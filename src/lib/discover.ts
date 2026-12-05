@@ -30,6 +30,48 @@ export function extractConstraints(q: string): Constraints {
   };
 }
 
+const DISCOVER_STOP = new Set([
+  "the", "and", "for", "with", "from", "that", "this", "are", "was", "were",
+  "create", "making", "make", "using", "use", "get", "want", "need", "looking",
+  "best", "good", "please", "how", "can", "could", "would", "like", "just",
+  "une", "des", "les", "pour", "avec", "dans", "que", "qui", "outil", "outils",
+  "créer", "faire", "utiliser", "besoin", "veux", "cherche", "trouver",
+]);
+
+/** Turn NL jobs into OR websearch terms (full sentences often match 0 FTS rows). */
+export function rewriteDiscoverFtsQuery(q: string): string {
+  const t = q.toLowerCase();
+  const tokens = t
+    .split(/[^a-zà-ÿ0-9]+/i)
+    .map((w) => w.trim())
+    .filter((w) => w.length > 2 && !DISCOVER_STOP.has(w));
+  const extras: string[] = [];
+  const photoToVideo =
+    /(photo|image|picture|pic).{0,40}(video|clip|reel|film|ads?)|(video|clip|reel).{0,40}(photo|image|picture)/i
+      .test(t) || /image[\s-]?to[\s-]?video|photo[\s-]?to[\s-]?video/i.test(t);
+  if (photoToVideo) {
+    extras.push(
+      "image-to-video",
+      "image to video",
+      "photo to video",
+      "video",
+      "ads",
+      "ugc",
+      "product video",
+      "short clip",
+    );
+  }
+  if (/vid[eé]o|montage|reel|clip|shorts|ugc/.test(t)) {
+    extras.push("video", "generate", "ads", "ugc", "clip");
+  }
+  if (/product|produit|ecommerce|ads?|publicit/.test(t)) {
+    extras.push("product", "ads", "marketing", "ugc");
+  }
+  const terms = [...new Set([...tokens, ...extras])].slice(0, 16);
+  if (!terms.length) return q;
+  return terms.map((term) => (term.includes(" ") ? `"${term}"` : term)).join(" OR ");
+}
+
 /** Scoring weights from the design brief (starting hypotheses). */
 export const DISCOVER_SCORE_WEIGHTS = {
   need: 0.4,
@@ -125,8 +167,9 @@ export async function discoverViaFts(
 ): Promise<Match[]> {
   const started = performance.now();
   const c = extractConstraints(q);
+  const ftsQ = rewriteDiscoverFtsQuery(q);
   const { data, error } = await supabase.rpc("search_published_tools", {
-    q,
+    q: ftsQ,
     want_free: c.free,
     want_oss: c.openSource,
     want_api: c.api,

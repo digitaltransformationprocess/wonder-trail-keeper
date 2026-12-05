@@ -73,7 +73,7 @@ function defaultMeta(path, base) {
     "/": {
       title: "AI Discov — Find the right AI solution for your use case.",
       description:
-        "Describe a job, get matched AI tools with reasons — or open a Top 10 list. Verified pricing and comparisons.",
+        "Describe a job, get matched AI tools with reasons - or open a Top 10 list. Verified pricing and comparisons.",
     },
     "/explore": {
       title: "Explore — AI solution catalog | AI Discov",

@@ -12,7 +12,7 @@ export const DEFAULT_OG_IMAGE_WIDTH = "1200";
 export const DEFAULT_OG_IMAGE_HEIGHT = "630";
 export const SITE_TAGLINE = "Find the right AI solution for your use case.";
 export const SITE_DESCRIPTION =
-  "Describe a job, get matched AI tools with reasons — or open a Top 10 list. Verified pricing and comparisons.";
+  "Describe a job, get matched AI tools with reasons - or open a Top 10 list. Verified pricing and comparisons.";
 
 export function siteUrl(): string {
   const raw = import.meta.env.VITE_SITE_URL;
@@ -61,19 +61,19 @@ export function sitewideHead(): SeoHeadParts {
     { property: "og:site_name", content: SITE_NAME },
     { property: "og:locale", content: SITE_LOCALE },
     { property: "og:type", content: "website" },
-    { property: "og:title", content: `${SITE_NAME} — ${SITE_TAGLINE}` },
+    { property: "og:title", content: `${SITE_NAME} - ${SITE_TAGLINE}` },
     { property: "og:description", content: SITE_DESCRIPTION },
     { property: "og:image", content: image },
     { property: "og:image:width", content: DEFAULT_OG_IMAGE_WIDTH },
     { property: "og:image:height", content: DEFAULT_OG_IMAGE_HEIGHT },
-    { property: "og:image:alt", content: `${SITE_NAME} — ${SITE_TAGLINE}` },
+    { property: "og:image:alt", content: `${SITE_NAME} - ${SITE_TAGLINE}` },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:site", content: SITE_X_HANDLE },
     { name: "twitter:creator", content: SITE_X_HANDLE },
-    { name: "twitter:title", content: `${SITE_NAME} — ${SITE_TAGLINE}` },
+    { name: "twitter:title", content: `${SITE_NAME} - ${SITE_TAGLINE}` },
     { name: "twitter:description", content: SITE_DESCRIPTION },
     { name: "twitter:image", content: image },
-    { name: "twitter:image:alt", content: `${SITE_NAME} — ${SITE_TAGLINE}` },
+    { name: "twitter:image:alt", content: `${SITE_NAME} - ${SITE_TAGLINE}` },
     { name: "theme-color", content: "#0a0a0a" },
     { name: "format-detection", content: "telephone=no" },
   ];

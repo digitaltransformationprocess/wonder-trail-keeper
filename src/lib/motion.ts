@@ -21,10 +21,10 @@ export const springSheet: Transition = {
   mass: 0.9,
 };
 
+/** Slide only — keep opacity at 1 so Bing/Google never treat the H1 as "missing". */
 export const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 18 },
+  hidden: { y: 14 },
   show: {
-    opacity: 1,
     y: 0,
     transition: springSoft,
   },

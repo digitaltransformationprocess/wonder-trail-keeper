@@ -21,6 +21,7 @@ import {
   Scale,
   Search,
   Sparkles,
+  Users,
   Video,
   Workflow,
   type LucideIcon,
@@ -67,6 +68,7 @@ const HOME_TOP_CATEGORY_SLUGS = [
   "finance",
   "legal",
   "healthcare",
+  "jobs",
 ] as const;
 
 const TOOLS_PER_CATEGORY = 10;
@@ -86,11 +88,11 @@ export const Route = createFileRoute("/")({
     mergeHead(
       {
         meta: [
-          { title: "AI Discov — Find the right AI solution for your use case." },
+          { title: "AI Discov - Find the right AI solution for your use case." },
           {
             name: "description",
             content:
-              "Describe a job, get matched AI tools with reasons — or open a Top 10 list. Verified pricing and comparisons.",
+              "Describe a job, get matched AI tools with reasons - or open a Top 10 list. Verified pricing and comparisons.",
           },
         ],
       },
@@ -118,6 +120,7 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
   finance: Landmark,
   legal: Scale,
   healthcare: HeartPulse,
+  jobs: Users,
 };
 
 function toolsInCategory(solutions: Solution[], slug: string): Solution[] {
@@ -425,16 +428,16 @@ function Discover() {
                   YOUR GATEWAY TO ARTIFICIAL INTELLIGENCE
                 </motion.div>
 
-                <motion.h1
-                  variants={fadeUp}
-                  className="type-display text-[2.35rem] leading-[1.05] text-foreground sm:text-[clamp(2.6rem,5vw,4.4rem)]"
-                >
-                  Discover the right
-                  <br />
-                  <span className="text-clarity">AI solution</span>
-                  <br />
-                  for your use case.
-                </motion.h1>
+                {/* Native h1 (not opacity-hidden) so Bing Live URL SEO sees it. */}
+                <motion.div variants={fadeUp}>
+                  <h1 className="type-display text-[2.35rem] leading-[1.05] text-foreground sm:text-[clamp(2.6rem,5vw,4.4rem)]">
+                    Discover the right
+                    <br />
+                    <span className="text-clarity">AI solution</span>
+                    <br />
+                    for your use case.
+                  </h1>
+                </motion.div>
 
                 <motion.p
                   variants={fadeUp}
@@ -445,12 +448,11 @@ function Discover() {
                 </motion.p>
               </>
             ) : (
-              <motion.h1
-                variants={fadeUp}
-                className="type-title text-[1.35rem] tracking-[-0.02em] text-foreground md:text-[1.5rem]"
-              >
-                Results
-              </motion.h1>
+              <motion.div variants={fadeUp}>
+                <h1 className="type-title text-[1.35rem] tracking-[-0.02em] text-foreground md:text-[1.5rem]">
+                  Results
+                </h1>
+              </motion.div>
             )}
 
             <motion.form
