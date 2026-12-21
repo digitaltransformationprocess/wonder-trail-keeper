@@ -128,8 +128,8 @@ export const Route = createFileRoute("/deals")({
     const updated = DEALS.map((d) => d.updatedAt).sort().at(-1) ?? "2026-11-16";
     const title =
       max > 0
-        ? `AI Deals ${new Date().getFullYear()} — up to ${max}% off promo codes | ${SITE_NAME}`
-        : `AI Deals & promo codes — verified offers | ${SITE_NAME}`;
+        ? `AI Deals ${new Date().getFullYear()} - up to ${max}% off promo codes | ${SITE_NAME}`
+        : `AI Deals & promo codes - verified offers | ${SITE_NAME}`;
     return mergeHead(
       {
         meta: [

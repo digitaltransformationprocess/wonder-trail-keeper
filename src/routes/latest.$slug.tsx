@@ -13,6 +13,7 @@ import {
   articleJsonLd,
   breadcrumbJsonLd,
   clipMetaDescription,
+  latestPageTitle,
   mergeHead,
   pageSeo,
 } from "@/lib/seo";
@@ -30,7 +31,7 @@ export const Route = createFileRoute("/latest/$slug")({
   head: ({ loaderData, params }) => {
     const item = loaderData?.item;
     if (!item) return {};
-    const title = `${item.title} | AI Discov`;
+    const title = latestPageTitle(item.title);
     const description = clipMetaDescription(item.summary || item.title, 155);
 
     return mergeHead(

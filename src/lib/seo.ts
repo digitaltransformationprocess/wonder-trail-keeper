@@ -1,4 +1,21 @@
 import type { Solution } from "@/lib/solutions";
+import {
+  categoryPageTitle,
+  clipMetaDescription,
+  latestPageTitle,
+  toolFaqItems,
+  toolMetaDescription,
+  toolPageTitle,
+} from "@/lib/seo-copy.mjs";
+
+export {
+  clipMetaDescription,
+  categoryPageTitle,
+  latestPageTitle,
+  toolFaqItems,
+  toolMetaDescription,
+  toolPageTitle,
+};
 
 export const SITE_NAME = "AI Discov";
 export const SITE_LOCALE = "en_US";
@@ -233,10 +250,15 @@ export function toolJsonLd(s: Solution, slug: string): Record<string, unknown> {
     name: s.name,
     description: s.description || s.summary,
     url: s.url || pageUrl,
+    mainEntityOfPage: pageUrl,
     applicationCategory: s.categories[0] ?? s.type,
   };
   const offers = offersForSolution(s);
-  if (offers) payload.offers = offers;
+  if (offers) payload["offers"] = offers;
+  if (s.pricingModel === "Free" || s.pricingModel === "Open source") {
+    payload["isAccessibleForFree"] = true;
+  }
+  if (s.platforms.length) payload["operatingSystem"] = s.platforms.join(", ");
   return payload;
 }
 
@@ -253,87 +275,8 @@ export function breadcrumbJsonLd(items: Array<{ name: string; path: string }>): 
   };
 }
 
-/** Clip meta descriptions to a SERP-friendly length (Semrush ~105–155). */
-export function clipMetaDescription(text: string, max = 155): string {
-  const t = (text || "").replace(/\s+/g, " ").trim();
-  if (!t) return "";
-  if (t.length <= max) return t;
-  const budget = max - 1;
-  const slice = t.slice(0, budget);
-  const sp = slice.lastIndexOf(" ");
-  const base = sp > Math.floor(budget * 0.55) ? slice.slice(0, sp) : slice;
-  return `${base.replace(/[,:;.–—-]\s*$/u, "").trimEnd()}…`;
-}
-
-/** Prefer ≤60 characters; shorten mid-phrase for long tool names. */
-export function toolPageTitle(name: string): string {
-  const suffix = " | AI Discov";
-  const candidates = [
-    `${name}: pricing, features & alternatives${suffix}`,
-    `${name}: pricing & alternatives${suffix}`,
-    `${name} — pricing & alternatives${suffix}`,
-    `${name} overview${suffix}`,
-    `${name}${suffix}`,
-  ];
-  for (const c of candidates) {
-    if (c.length <= 60) return c;
-  }
-  const maxName = Math.max(8, 60 - suffix.length - 1);
-  return `${name.slice(0, maxName)}…${suffix}`;
-}
-
-export function toolMetaDescription(s: Solution): string {
-  const raw =
-    s.summary?.trim() ||
-    s.description?.trim() ||
-    `${s.name}: pricing, features, and alternatives on AI Discov.`;
-  return clipMetaDescription(raw, 155);
-}
-
 export function toolFaqJsonLd(s: Solution): Record<string, unknown> {
-  const priceHint =
-    s.price?.trim() && !/to verify|not disclosed|n\/a/i.test(s.price)
-      ? s.price.trim()
-      : null;
-  const apiText =
-    s.apiAvailable === true
-      ? `Yes — ${s.name} lists an API as available${s.apiDocsUrl ? ` (docs: ${s.apiDocsUrl})` : ""}.`
-      : s.apiAvailable === false
-        ? `No API is listed as available for ${s.name} on AI Discov.`
-        : `API availability for ${s.name} is not disclosed on AI Discov.`;
-
-  const faqs: Array<{ q: string; a: string }> = [
-    {
-      q: `What is ${s.name}?`,
-      a:
-        s.summary?.trim() ||
-        `${s.name} is an AI ${s.type || "solution"} from ${s.publisher}, listed on AI Discov.`,
-    },
-    {
-      q: `How much does ${s.name} cost?`,
-      a: priceHint
-        ? `${s.name} is listed as ${s.pricingModel} (${priceHint}) on AI Discov. Confirm current pricing on the official site.`
-        : `${s.name} is listed as ${s.pricingModel} on AI Discov. Confirm current pricing on the official site.`,
-    },
-    {
-      q: `Does ${s.name} have an API?`,
-      a: apiText,
-    },
-    {
-      q: `Is ${s.name} open source?`,
-      a: s.openSource
-        ? `Yes — ${s.name} is listed as open source${s.license?.trim() ? ` (${s.license.trim()})` : ""}.`
-        : `No — ${s.name} is not listed as open source on AI Discov.`,
-    },
-  ];
-
-  if (s.audience.length) {
-    faqs.push({
-      q: `Who is ${s.name} for?`,
-      a: `${s.name} is geared toward ${s.audience.join(", ")}.`,
-    });
-  }
-
+  const faqs = toolFaqItems(s);
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",

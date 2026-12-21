@@ -47,7 +47,7 @@ export const Route = createFileRoute("/news")({
       {
         meta: [
           {
-            title: "AI News — model launches, agents & tools | AI Discov",
+            title: "AI News - model launches, agents & tools | AI Discov",
           },
           {
             name: "description",

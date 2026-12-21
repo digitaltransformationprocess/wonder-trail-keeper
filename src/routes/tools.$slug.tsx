@@ -9,6 +9,7 @@ import {
   breadcrumbJsonLd,
   mergeHead,
   pageSeo,
+  toolFaqItems,
   toolFaqJsonLd,
   toolJsonLd,
   toolMetaDescription,
@@ -37,7 +38,7 @@ export const Route = createFileRoute("/tools/$slug")({
   head: ({ loaderData, params }) => {
     if (!loaderData?.solution) return {};
     const s = loaderData.solution;
-    const title = toolPageTitle(s.name);
+    const title = toolPageTitle(s);
     const description = toolMetaDescription(s);
     const primaryCat = s.categorySlugs[0]
       ? { name: s.categories[0] ?? "Category", path: `/categories/${s.categorySlugs[0]}` }
@@ -222,6 +223,9 @@ function Detail() {
         by {s.publisher}
         <span className="mx-2 text-muted-foreground/50">·</span>
         Updated {s.verifiedAt}
+      </motion.p>
+      <motion.p variants={fadeUp} className="mt-2 max-w-2xl text-[0.875rem] text-muted-foreground">
+        Independent {s.name} listing on AI Discov, not the official {s.name} website.
       </motion.p>
 
       <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
@@ -542,6 +546,18 @@ function Detail() {
           </motion.ul>
         </section>
       ) : null}
+
+      <motion.section variants={fadeUp} className="mt-16 max-w-2xl">
+        <h2 className="type-title text-[1.75rem]">{s.name} FAQ</h2>
+        <dl className="mt-5 space-y-5">
+          {toolFaqItems(s).map((item) => (
+            <div key={item.q}>
+              <dt className="font-medium text-foreground">{item.q}</dt>
+              <dd className="mt-1 text-[0.9375rem] text-muted-foreground">{item.a}</dd>
+            </div>
+          ))}
+        </dl>
+      </motion.section>
 
       {alts.length > 0 && (
         <section>

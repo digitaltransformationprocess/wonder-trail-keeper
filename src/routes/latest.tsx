@@ -38,7 +38,7 @@ export const Route = createFileRoute("/latest")({
     mergeHead(
       {
         meta: [
-          { title: "Latest — AI models, features & updates | AI Discov" },
+          { title: "Latest - AI models, features & updates | AI Discov" },
           {
             name: "description",
             content:

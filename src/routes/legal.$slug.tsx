@@ -17,7 +17,7 @@ export const Route = createFileRoute("/legal/$slug")({
     return mergeHead(
       {
         meta: [
-          { title: `${doc?.title ?? "Legal"} — ${LEGAL.productName}` },
+          { title: `${doc?.title ?? "Legal"} | ${LEGAL.productName}` },
           { name: "description", content: doc?.subtitle ?? "Legal document" },
         ],
       },

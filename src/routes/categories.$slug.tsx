@@ -9,7 +9,7 @@ import {
   solutionsQuery,
 } from "@/lib/solutions";
 import { fadeUp, springSoft, staggerChildren } from "@/lib/motion";
-import { breadcrumbJsonLd, mergeHead, pageSeo } from "@/lib/seo";
+import { breadcrumbJsonLd, categoryPageTitle, mergeHead, pageSeo } from "@/lib/seo";
 
 export const Route = createFileRoute("/categories/$slug")({
   loader: async ({ context, params }) => {
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/categories/$slug")({
     return mergeHead(
       {
         meta: [
-          { title: `${name} — AI category | AI Discov` },
+          { title: categoryPageTitle(name) },
           {
             name: "description",
             content:

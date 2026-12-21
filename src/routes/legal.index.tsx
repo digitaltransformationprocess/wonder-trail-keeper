@@ -9,7 +9,7 @@ export const Route = createFileRoute("/legal/")({
     mergeHead(
       {
         meta: [
-          { title: `Legal — ${LEGAL.productName}` },
+          { title: `Legal | ${LEGAL.productName}` },
           {
             name: "description",
             content: "Terms of Use, Privacy Policy, Cookie Notice, Acceptable Use, and Disclaimer.",
