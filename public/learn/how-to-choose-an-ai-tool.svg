@@ -1,38 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
   <title id="title">How to choose an AI tool</title>
   <desc id="desc">Write the job, compare two tools on the same task, then score edit time.</desc>
-  <rect width="960" height="540" rx="36" fill="#16181f"/>
-  <text x="48" y="58" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="18" letter-spacing="2">TOOL CHOICE</text>
-  <rect x="48" y="88" width="250" height="380" rx="24" fill="#222733"/>
-  <text x="76" y="132" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="600">1. Job</text>
-  <text x="76" y="178" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Output</text>
-  <text x="76" y="214" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Reader</text>
-  <text x="76" y="250" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Quality bar</text>
-  <text x="76" y="286" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Time limit</text>
-  <rect x="76" y="324" width="194" height="104" rx="16" fill="#1b2130"/>
-  <text x="96" y="366" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="16">Not a category</text>
-  <text x="96" y="396" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="16">A finished result</text>
-  <rect x="340" y="88" width="250" height="176" rx="22" fill="#2a3346"/>
-  <text x="364" y="136" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">Tool A</text>
-  <text x="364" y="176" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Same job</text>
-  <text x="364" y="210" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Same files</text>
-  <rect x="340" y="292" width="250" height="176" rx="22" fill="#243044"/>
-  <text x="364" y="340" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">Tool B</text>
-  <text x="364" y="380" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Same job</text>
-  <text x="364" y="414" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Same files</text>
-  <path d="M610 270h48" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
-  <path d="M644 256l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="682" y="88" width="230" height="380" rx="24" fill="#222733"/>
-  <text x="710" y="136" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">Score</text>
-  <text x="710" y="186" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Accuracy</text>
-  <rect x="710" y="204" width="174" height="14" rx="7" fill="#3d4d6d"/>
-  <rect x="710" y="204" width="128" height="14" rx="7" fill="#8ea0c4"/>
-  <text x="710" y="256" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Edit time</text>
-  <rect x="710" y="274" width="174" height="14" rx="7" fill="#3d4d6d"/>
-  <rect x="710" y="274" width="96" height="14" rx="7" fill="#6f84ad"/>
-  <text x="710" y="326" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Reuse?</text>
-  <rect x="710" y="344" width="174" height="14" rx="7" fill="#3d4d6d"/>
-  <rect x="710" y="344" width="150" height="14" rx="7" fill="#9bb0d4"/>
-  <text x="710" y="408" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="16">Keep the faster</text>
-  <text x="710" y="434" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="16">finished result</text>
+  <rect width="960" height="300" rx="28" fill="#16181f"/>
+  <text x="36" y="40" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="15" letter-spacing="1.6">TOOL CHOICE</text>
+  <rect x="36" y="62" width="250" height="204" rx="18" fill="#222733"/>
+  <text x="56" y="100" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600">1. Job</text>
+  <text x="56" y="136" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="15">Output, reader</text>
+  <text x="56" y="162" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="15">Quality bar, time limit</text>
+  <text x="56" y="210" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Not a category</text>
+  <text x="56" y="234" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="14">A finished result</text>
+  <rect x="306" y="62" width="200" height="94" rx="16" fill="#2a3346"/>
+  <text x="326" y="100" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="600">Tool A</text>
+  <text x="326" y="128" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="14">Same job and files</text>
+  <rect x="306" y="172" width="200" height="94" rx="16" fill="#243044"/>
+  <text x="326" y="210" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="600">Tool B</text>
+  <text x="326" y="238" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="14">Same job and files</text>
+  <path d="M522 150h28" stroke="#8ea0c4" stroke-width="3" stroke-linecap="round"/>
+  <path d="M540 140l12 10-12 10" fill="none" stroke="#8ea0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="566" y="62" width="358" height="204" rx="18" fill="#222733"/>
+  <text x="586" y="100" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600">Score</text>
+  <text x="586" y="136" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="15">Accuracy</text>
+  <rect x="680" y="124" width="210" height="10" rx="5" fill="#3d4d6d"/>
+  <rect x="680" y="124" width="150" height="10" rx="5" fill="#8ea0c4"/>
+  <text x="586" y="172" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="15">Edit time</text>
+  <rect x="680" y="160" width="210" height="10" rx="5" fill="#3d4d6d"/>
+  <rect x="680" y="160" width="112" height="10" rx="5" fill="#6f84ad"/>
+  <text x="586" y="214" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="15">Keep the faster finished result</text>
 </svg>

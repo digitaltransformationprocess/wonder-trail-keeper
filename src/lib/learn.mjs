@@ -854,7 +854,7 @@ export function learnCrawlerHtml(lesson) {
         ${outcomes ? `<h2>What you will learn</h2><ul>${outcomes}</ul>` : ""}
         ${
           lesson.image?.src
-            ? `<figure><img src="${escapeHtml(lesson.image.src)}" alt="${escapeHtml(lesson.image.alt || title)}" width="960" height="540" /><figcaption>${escapeHtml(lesson.image.caption || "")}</figcaption></figure>`
+            ? `<figure><img src="${escapeHtml(lesson.image.src)}" alt="${escapeHtml(lesson.image.alt || title)}" width="960" height="300" /><figcaption>${escapeHtml(lesson.image.caption || "")}</figcaption></figure>`
             : ""
         }
         ${
