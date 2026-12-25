@@ -29,7 +29,7 @@ export const Route = createFileRoute("/learn")({
           {
             name: "description",
             content:
-              "Short AI training lessons: choose a tool, write better prompts, check answers, understand RAG and agents, and use AI safely at work.",
+              "Short AI training lessons: choose a tool, write better prompts, check answers, understand RAG and agents, use AI safely at work, and turn tip lists into a real workflow.",
           },
         ],
       },

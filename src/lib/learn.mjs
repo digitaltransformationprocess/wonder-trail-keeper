@@ -216,7 +216,7 @@ Pick a real message you need to write. Draft a four-part prompt, generate an ans
 
 ## Next
 
-Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) before you publish anything important. If you still need a product, go back to [How to choose an AI tool](/learn/how-to-choose-an-ai-tool).`,
+Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) before you publish anything important. If you still need a product, go back to [How to choose an AI tool](/learn/how-to-choose-an-ai-tool). To practice with a current public list, try [How to use an AI tip list on a real job](/learn/use-ai-tips-on-a-real-job).`,
   },
   {
     slug: "how-to-check-an-ai-answer",
@@ -640,7 +640,122 @@ Take one document you used this week. Classify it, list any details that should 
 
 ## Next
 
-Pair this lesson with [How to check an AI answer](/learn/how-to-check-an-ai-answer). If a tool will act on systems, not just draft text, read [Agents vs chat assistants](/learn/agents-vs-chat-assistants).`,
+Pair this lesson with [How to check an AI answer](/learn/how-to-check-an-ai-answer). If a tool will act on systems, not just draft text, read [Agents vs chat assistants](/learn/agents-vs-chat-assistants). To practice with a current public tip list, continue with [How to use an AI tip list on a real job](/learn/use-ai-tips-on-a-real-job).`,
+  },
+  {
+    slug: "use-ai-tips-on-a-real-job",
+    title: "How to use an AI tip list on a real job",
+    summary:
+      "A practice lesson on turning Google’s 2026 tips and prompts into one checked workflow, instead of copying a long list into chat.",
+    track: "practice",
+    level: "beginner",
+    minutes: 15,
+    order: 7,
+    updatedAt: "2026-12-25",
+    outcomes: [
+      "Pick one job from a tip list instead of trying every feature",
+      "Rewrite a sample prompt with your own files, limits, and format",
+      "Check sources, availability, and sensitive data before you use the result",
+    ],
+    relatedSlugs: ["prompting-fundamentals", "how-to-check-an-ai-answer", "using-ai-at-work-safely"],
+    image: {
+      src: "/learn/use-ai-tips-on-a-real-job.svg",
+      alt: "Five steps from one job to an adapted tip, a single run, a source check, and a saved prompt.",
+      caption: "Use a tip list as a menu. Finish one job, check the result, then save only the prompt that worked.",
+    },
+    schema: {
+      title: "Tip to workflow",
+      caption: "A published tip is a starting point. The useful result is a checked output for your job.",
+      layout: "flow",
+      steps: [
+        { title: "Pick one job", detail: "Choose a task you actually need to finish this week." },
+        { title: "Adapt the tip", detail: "Add your files, limits, audience, and output format." },
+        { title: "Run once", detail: "Ask for one draft, list, or comparison. Do not stack ten tips." },
+        { title: "Check the source", detail: "Open citations, prices, dates, and product limits yourself." },
+        { title: "Save what worked", detail: "Keep the prompt only if the checked result was usable." },
+      ],
+    },
+    body: `On December 21, 2026, Google published [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/). The same roundup was shared by [News from Google](https://x.com/NewsFromGoogle/status/2135763894199050439). It covers Gemini, Search, Chrome, Maps, Photos, and other Google tools.
+
+A list like that is useful as a menu. It is not a lesson by itself. Copying all 70 tips into a chat will not finish your work, and some features depend on the account, device, language, or region.
+
+## Lesson goal
+
+You will take one published tip, turn it into a prompt for a real job, and check the result before you use it.
+
+## 1. Treat the list as a menu
+
+Google grouped the roundup around everyday jobs: documents and inbox work, an assistant that can see or hear, study, building apps, shopping, travel, photos, and account safety.
+
+Start from the job, not from the feature name:
+
+- Writing: resume bullets, meeting notes, a follow-up email
+- Research: a dense page, a spreadsheet, a set of sources
+- Planning: a trip budget, a flight price, a saved place
+- Checking: a citation, a suspicious text, an AI watermark
+
+If you do not have that job this week, skip the tip. Trying a feature is not the same as finishing work.
+
+## 2. Adapt the sample prompt
+
+Google’s resume tip includes a sample prompt. The useful parts are the role, the source notes, the number of bullets, and the tone. A copied prompt still needs your material.
+
+A safer version for practice: “Act as a professional resume writer. Use only the notes below. Turn them into four resume bullets for a [role]. Start each bullet with an action verb. Do not invent numbers, employers, or dates. If a result is not in the notes, write not stated. Keep the tone clear and ATS-friendly. Notes: [paste your notes]. Job description: [paste the target role].”
+
+The same pattern works for other tips in the roundup. Google’s gift prompt asks for a person, hobbies, and a dollar cap. Google’s leftover-recipe prompt asks for the ingredients you actually have and a time limit. Google’s Gmail subscription prompt asks for the service, monthly cost, and next renewal date. In each case, the constraint is what makes the answer usable.
+
+Do not paste a resume, inbox, tax file, or customer record into a personal tool unless your workplace allows it. See [Using AI at work safely](/learn/using-ai-at-work-safely).
+
+## 3. Match the tip to the tool you can actually open
+
+The roundup mixes chat prompts with product features. Examples from the official list:
+
+- Gemini in Chrome can summarize a page beside the site you are reading.
+- Google Sheets can fill cells with Gemini and attach web citations, which Google says you can open to double-check facts.
+- Auto browse in Gemini in Chrome can take multi-step browser tasks, and Google says it asks for confirmation before sensitive steps.
+- The Gemini agent can stage drafts or calendar items, and Google says important actions need a voice or one-tap approval.
+- SynthID Detector can check whether an image, video, or audio clip carries a SynthID watermark from Google or partner tools.
+
+Availability is not universal. The same article ties some tips to Pixel devices, paid plans, or specific apps. Open the current product page before you plan work around a feature. If the feature is missing, use the underlying job with a tool you already have: summarize the page, list the fees, or compare the two options.
+
+[Gemini](/tools/gemini) is in the catalog if you want the product page. This lesson does not assume you should switch tools.
+
+## 4. Check the result, including citations
+
+A citation, a price, a renewal date, or a flight fare is a claim. Open the source.
+
+For the Sheets tip, click the cell citation and confirm the page actually supports the number. For a trip plan, check dates and prices on the airline or hotel page. For a subscription list, open the receipt.
+
+A SynthID hit is evidence that a watermark was found. No hit does not prove the file is untouched, because not every generator uses SynthID. Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) for the rest of the verification routine.
+
+If the tool can send, buy, delete, or change a setting, stop at the draft. Confirm the action yourself.
+
+## 5. Keep only the prompt that survived the check
+
+When the checked result is usable, save three lines:
+
+- the job
+- the prompt
+- what you had to correct
+
+That saved prompt is the learning outcome. The other 69 tips can wait until you have those jobs.
+
+## Practice
+
+Open the official Google roundup. Pick one tip that matches a job you have this week. Rewrite the prompt with your own constraints. Run it once. Check every number, name, date, or citation against the original source. Keep the prompt only if you would use the result.
+
+## Checklist
+
+- You chose one job, not the whole list.
+- The prompt includes your source material and a limit.
+- Missing facts are marked, not invented.
+- Citations, prices, and dates were opened, not trusted from the summary.
+- Sensitive files stayed out of a tool your workplace does not allow.
+- Any send, purchase, or account change still needs your confirmation.
+
+## Next
+
+Review [Prompting fundamentals](/learn/prompting-fundamentals) if the first draft was vague. If the tool will act in a browser or inbox, read [Chat assistants, agents, and automations](/learn/agents-vs-chat-assistants).`,
   },
 ];
 

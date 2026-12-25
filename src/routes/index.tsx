@@ -694,8 +694,8 @@ function Discover() {
                   Train on the AI skills behind the tools
                 </h2>
                 <p className="mt-2 text-[0.9375rem] leading-7 text-muted-foreground">
-                  Short lessons on choosing a tool, prompting, checking answers, RAG, agents, and
-                  safer workplace use.
+                  Short lessons on choosing a tool, prompting, checking answers, RAG, agents,
+                  safer workplace use, and turning AI tips into a real workflow.
                 </p>
               </div>
               <Link

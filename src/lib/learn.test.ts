@@ -14,7 +14,11 @@ describe("Learning Hub", () => {
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(lessonBySlug("prompting-fundamentals")?.title).toMatch(/Prompting/);
     expect(nextLesson("how-to-choose-an-ai-tool")?.slug).toBe("prompting-fundamentals");
-    expect(nextLesson("using-ai-at-work-safely")).toBeUndefined();
+    expect(nextLesson("using-ai-at-work-safely")?.slug).toBe("use-ai-tips-on-a-real-job");
+    expect(nextLesson("use-ai-tips-on-a-real-job")).toBeUndefined();
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).toContain(
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    );
   });
 
   it("filters lessons by track and writes crawler HTML", () => {
