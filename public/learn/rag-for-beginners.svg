@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">RAG flow from documents to a grounded answer</title>
+  <desc id="desc">Documents are indexed, relevant passages are retrieved, and the model writes an answer from those passages.</desc>
+  <rect width="960" height="540" rx="36" fill="#16181f"/>
+  <circle cx="100" cy="90" r="90" fill="#2a3144" opacity="0.5"/>
+  <rect x="54" y="150" width="150" height="200" rx="18" fill="#2a3346"/>
+  <rect x="78" y="186" width="150" height="200" rx="18" fill="#243044"/>
+  <rect x="102" y="222" width="150" height="200" rx="18" fill="#2c364a"/>
+  <rect x="126" y="254" width="102" height="10" rx="5" fill="#8ea0c4"/>
+  <rect x="126" y="278" width="86" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="126" y="302" width="94" height="10" rx="5" fill="#6d7c9a"/>
+  <path d="M272 322h58" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M314 308l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="350" y="168" width="200" height="204" rx="24" fill="#222733"/>
+  <rect x="374" y="196" width="96" height="12" rx="6" fill="#8ea0c4"/>
+  <rect x="374" y="232" width="152" height="36" rx="12" fill="#1b2130"/>
+  <rect x="374" y="280" width="152" height="36" rx="12" fill="#1b2130"/>
+  <rect x="374" y="328" width="112" height="10" rx="5" fill="#6d7c9a"/>
+  <path d="M570 270h58" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M612 256l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="648" y="128" width="256" height="284" rx="24" fill="#2a3346"/>
+  <rect x="676" y="160" width="120" height="12" rx="6" fill="#c5d0e6"/>
+  <rect x="676" y="196" width="200" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="676" y="220" width="176" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="676" y="256" width="200" height="72" rx="16" fill="#1b2130"/>
+  <rect x="694" y="278" width="164" height="10" rx="5" fill="#9bb0d4"/>
+  <rect x="694" y="300" width="120" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="676" y="352" width="92" height="28" rx="14" fill="#8ea0c4"/>
+</svg>

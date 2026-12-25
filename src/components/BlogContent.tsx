@@ -55,12 +55,13 @@ function inlineFormat(text: string): ReactNode[] {
     } else {
       const link = token.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
       if (link) {
+        const href = link[2] ?? "";
+        const internal = href.startsWith("/");
         parts.push(
           <a
             key={key++}
-            href={link[2]}
-            target="_blank"
-            rel="noreferrer"
+            href={href}
+            {...(internal ? {} : { target: "_blank", rel: "noreferrer" })}
             className="text-primary underline-offset-2 hover:underline"
           >
             {link[1]}

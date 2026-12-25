@@ -44,6 +44,7 @@ export function SiteShell({
     { to: "/", label: "Discover", exact: true },
     { to: "/explore", label: "Explore", exact: false },
     { to: "/latest", label: "Latest", exact: false },
+    { to: "/learn", label: "Learn", exact: false },
     { to: "/news", label: "News", exact: false },
     { to: "/deals", label: "Deals", exact: false },
     {
@@ -182,6 +183,9 @@ export function SiteShell({
               </svg>
               {SITE_X_HANDLE}
             </a>
+            <Link to="/learn" className="transition-apple hover:text-foreground">
+              Learning Hub
+            </Link>
             <Link to="/legal" className="transition-apple hover:text-foreground">
               Legal
             </Link>

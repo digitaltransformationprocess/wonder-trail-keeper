@@ -75,130 +75,115 @@ export const DEALS: Deal[] = [
     name: "Higgsfield AI",
     slug: "higgsfield",
     summary:
-      "Create cinematic videos, dynamic scenes and visual stories with AI.",
+      "Upgrade offer through 22 Dec: up to 70% off plus unlimited Anime Studio for up to 14 days.",
     pricing: "freemium",
     category: "video",
     offerType: "discount",
-    features: ["Text to video", "Cinematic styles", "High quality"],
-    discountPercent: 65,
+    features: ["Up to 70% off", "Anime Studio", "Ends 22 Dec"],
+    discountPercent: 70,
     offerUrl: "https://higgsfield.ai?fpr=aidiscov-e700b5",
     toolSlug: "higgsfield",
     logoUrl: "https://www.google.com/s2/favicons?domain=higgsfield.ai&sz=128",
     verified: true,
     featured: true,
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-21",
+    expiresAt: "2026-12-22",
     notes:
-      "Black Friday promo: up to 65% off shown on Higgsfield via the partner link (confirm at checkout; offer is time-limited).",
+      "Higgsfield winter unlimited sale: 70% off upgrades and unlimited Anime Studio, listed from 18 Dec 00:00 UTC to 23 Dec 00:00 UTC. Confirm the live countdown and checkout price.",
   },
   {
     id: "elevenlabs",
     name: "ElevenLabs",
     slug: "elevenlabs",
     summary:
-      "AI voice platform: ElevenCreative (TTS, cloning, dubbing), ElevenAgents, and ElevenAPI.",
+      "First-month promo through 29 Dec: Starter $1 then $6/mo, Creator $11 then $22/mo.",
     pricing: "freemium",
     category: "audio",
-    offerType: "partner",
-    features: ["ElevenCreative", "ElevenAgents", "ElevenAPI"],
+    offerType: "discount",
+    features: ["Starter $1 first month", "Creator $11 first month", "Ends 29 Dec"],
     offerUrl: "https://try.elevenlabs.io/svxp5cd3i356",
     toolSlug: "elevenlabs",
     logoUrl: "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
     verified: true,
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-12-21",
+    expiresAt: "2026-12-29",
     notes:
-      "Partner link — covers Creative, Agents, and API sign-ups (plans and trials set on ElevenLabs).",
+      "ElevenLabs pricing: first month for $1 banner, ends December 29. Starter $1 then $6; Creator $11 then $22. First-month offers can be used once. Partner link still applies.",
   },
   {
     id: "elevencreative",
     name: "ElevenCreative",
     slug: "elevencreative",
     summary:
-      "AI-native creative workspace for audio and video — text to speech, voice cloning, and dubbing at scale.",
+      "TTS, cloning, and dubbing workspace. Eligible plans: Starter $1 first month, Creator $11 first month, through 29 Dec.",
     pricing: "freemium",
     category: "audio",
-    offerType: "partner",
-    features: ["Text to Speech", "Voice cloning", "Dubbing"],
+    offerType: "discount",
+    features: ["Text to Speech", "Voice cloning", "Ends 29 Dec"],
     offerUrl: "https://try.elevenlabs.io/svxp5cd3i356",
     toolSlug: "elevencreative",
     logoUrl: "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
     verified: true,
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-12-21",
+    expiresAt: "2026-12-29",
     notes:
-      "Partner link for ElevenCreative (TTS, Voices / cloning, Dubbing). Confirm current plans on ElevenLabs.",
+      "Same ElevenLabs first-month offer and partner link. Confirm plan eligibility on ElevenLabs before paying.",
   },
   {
     id: "elevenagents",
     name: "ElevenAgents",
     slug: "elevenagents",
     summary:
-      "Conversational AI voice agents for support, sales qualification, and more — high-value ElevenLabs product line.",
+      "Voice agents for support and sales. Agents plans list the same first-month promo: Starter $1 then $6/mo, through 29 Dec.",
     pricing: "freemium",
     category: "audio",
-    offerType: "partner",
-    features: ["Voice agents", "Customer support", "Sales qualification"],
+    offerType: "discount",
+    features: ["Voice agents", "Starter $1 first month", "Ends 29 Dec"],
     offerUrl: "https://try.elevenlabs.io/svxp5cd3i356",
     toolSlug: "elevenagents",
     logoUrl: "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
     verified: true,
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-12-21",
+    expiresAt: "2026-12-29",
     notes:
-      "Partner link for ElevenAgents (conversational voice agents). Confirm pricing and eligibility on ElevenLabs.",
+      "ElevenAgents pricing page shows Starter $1 first month then $6, Creator $11 then $22. Confirm eligibility at checkout.",
   },
   {
     id: "elevenapi",
     name: "ElevenAPI",
     slug: "elevenapi",
     summary:
-      "Developer API to embed ElevenLabs voice models into your own apps and products.",
+      "Voice API for apps and products. Self-serve plans list Starter $1 first month then $6, and Creator $11 first month then $22.",
     pricing: "freemium",
     category: "audio",
-    offerType: "partner",
-    features: ["Voice API", "TTS models", "Developer SDKs"],
+    offerType: "discount",
+    features: ["Voice API", "Starter $1 first month", "Developer SDKs"],
     offerUrl: "https://try.elevenlabs.io/svxp5cd3i356",
     toolSlug: "elevenapi",
     logoUrl: "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
     verified: true,
-    updatedAt: "2026-11-19",
+    updatedAt: "2026-12-21",
+    expiresAt: "2026-12-29",
     notes:
-      "Partner link for ElevenAPI developer sign-ups. Confirm API credits and plan limits on ElevenLabs.",
+      "ElevenAPI pricing lists Starter $6 with first month $1 and Creator $22 with first month $11. Confirm plan limits on ElevenLabs.",
   },
   {
     id: "murf",
     name: "Murf AI",
     slug: "murf",
     summary:
-      "AI voice & conversational agents — Studio TTS, dubbing, voice cloning, and TTS APIs for agents and content.",
+      "Studio TTS, dubbing, and voice APIs. Free Studio start; Creator listed at $19/mo; API trial includes $10 credits.",
     pricing: "freemium",
     category: "audio",
     offerType: "partner",
-    features: ["Studio TTS", "Voice agents", "Dubbing", "TTS API"],
+    features: ["Studio TTS", "Voice agents", "Dubbing", "$10 API credits"],
     offerUrl: "https://get.murf.ai/z72xb1oikg7m",
     toolSlug: "murf",
     logoUrl: "https://www.google.com/s2/favicons?domain=murf.ai&sz=128",
     verified: true,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-21",
     notes:
-      "Partner referral link — credited signups via this URL. Confirm current plans and trials on Murf.",
-  },
-  {
-    id: "mistral-vibe-lechonk",
-    name: "Mistral Vibe Pro",
-    slug: "mistral-vibe-lechonk",
-    summary:
-      "Vibe Desktop is out (macOS/Windows). Building in Europe? Try Pro free with coupon LECHONK.",
-    pricing: "trial",
-    category: "coding",
-    offerType: "code",
-    features: ["Desktop macOS/Windows", "Local or remote agents", "Code LECHONK"],
-    code: "LECHONK",
-    offerUrl: "https://mistral.ai/products/vibe/",
-    toolSlug: "mistral-vibe",
-    logoUrl: "https://www.google.com/s2/favicons?domain=mistral.ai&sz=128",
-    verified: true,
-    updatedAt: "2026-11-18",
-    expiresAt: "2026-12-18",
-    notes:
-      "Coupon LECHONK — Europe builders, limited stock. Confirm eligibility and redemption on Mistral; offers can sell out.",
+      "Partner link still redirects to Murf. Pricing page: free Studio, Creator $19/mo, Business $66/mo, API free trial with $10 credits. A yearly Save 33% badge is shown, but listed yearly totals matched 12x monthly, so no percent-off is claimed.",
   },
 ];
 
@@ -221,20 +206,29 @@ export const DEALS_FAQS: Array<{ q: string; a: string }> = [
   },
 ];
 
-export function featuredDeal(deals: Deal[] = DEALS): Deal | undefined {
+export function isDealActive(deal: Deal, today = new Date()): boolean {
+  if (!deal.expiresAt) return true;
+  return deal.expiresAt.slice(0, 10) >= today.toISOString().slice(0, 10);
+}
+
+export function activeDeals(deals: Deal[] = DEALS, today = new Date()): Deal[] {
+  return deals.filter((deal) => isDealActive(deal, today));
+}
+
+export function featuredDeal(deals: Deal[] = activeDeals()): Deal | undefined {
   return deals.find((d) => d.featured) ?? [...deals].sort(
     (a, b) => (b.discountPercent ?? 0) - (a.discountPercent ?? 0),
   )[0];
 }
 
 /** Active deal for a catalog tool page, if any. */
-export function dealForToolSlug(toolSlug: string, deals: Deal[] = DEALS): Deal | undefined {
+export function dealForToolSlug(toolSlug: string, deals: Deal[] = activeDeals()): Deal | undefined {
   const key = toolSlug.trim().toLowerCase();
   if (!key) return undefined;
   return deals.find((d) => d.toolSlug?.toLowerCase() === key || d.slug.toLowerCase() === key);
 }
 
-export function maxDealDiscount(deals: Deal[] = DEALS): number {
+export function maxDealDiscount(deals: Deal[] = activeDeals()): number {
   return deals.reduce((max, d) => Math.max(max, d.discountPercent ?? 0), 0);
 }
 

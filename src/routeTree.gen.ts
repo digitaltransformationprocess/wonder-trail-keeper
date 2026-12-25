@@ -15,6 +15,7 @@ import { Route as CompareRouteImport } from './routes/compare'
 import { Route as DealsRouteImport } from './routes/deals'
 import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as LatestRouteImport } from './routes/latest'
+import { Route as LearnRouteImport } from './routes/learn'
 import { Route as LegalRouteImport } from './routes/legal'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as NewsRouteImport } from './routes/news'
@@ -27,6 +28,7 @@ import { Route as AdminSourcesRouteImport } from './routes/admin/sources'
 import { Route as AdminTaxonomyRouteImport } from './routes/admin/taxonomy'
 import { Route as CategoriesSlugRouteImport } from './routes/categories.$slug'
 import { Route as LatestSlugRouteImport } from './routes/latest.$slug'
+import { Route as LearnSlugRouteImport } from './routes/learn.$slug'
 import { Route as LegalIndexRouteImport } from './routes/legal.index'
 import { Route as LegalSlugRouteImport } from './routes/legal.$slug'
 import { Route as ToolsSlugRouteImport } from './routes/tools.$slug'
@@ -65,6 +67,11 @@ const ExploreRoute = ExploreRouteImport.update({
 const LatestRoute = LatestRouteImport.update({
   id: '/latest',
   path: '/latest',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LearnRoute = LearnRouteImport.update({
+  id: '/learn',
+  path: '/learn',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LegalRoute = LegalRouteImport.update({
@@ -127,6 +134,11 @@ const LatestSlugRoute = LatestSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => LatestRoute,
 } as any)
+const LearnSlugRoute = LearnSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => LearnRoute,
+} as any)
 const LegalIndexRoute = LegalIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -180,6 +192,7 @@ export interface FileRoutesByFullPath {
   '/deals': typeof DealsRoute
   '/explore': typeof ExploreRoute
   '/latest': typeof LatestRouteWithChildren
+  '/learn': typeof LearnRouteWithChildren
   '/legal': typeof LegalRouteWithChildren
   '/library': typeof LibraryRoute
   '/news': typeof NewsRoute
@@ -191,6 +204,7 @@ export interface FileRoutesByFullPath {
   '/admin/taxonomy': typeof AdminTaxonomyRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/latest/$slug': typeof LatestSlugRoute
+  '/learn/$slug': typeof LearnSlugRoute
   '/legal/$slug': typeof LegalSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/admin/': typeof AdminIndexRoute
@@ -208,6 +222,7 @@ export interface FileRoutesByTo {
   '/deals': typeof DealsRoute
   '/explore': typeof ExploreRoute
   '/latest': typeof LatestRouteWithChildren
+  '/learn': typeof LearnRouteWithChildren
   '/library': typeof LibraryRoute
   '/news': typeof NewsRoute
   '/admin/changes': typeof AdminChangesRoute
@@ -218,6 +233,7 @@ export interface FileRoutesByTo {
   '/admin/taxonomy': typeof AdminTaxonomyRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/latest/$slug': typeof LatestSlugRoute
+  '/learn/$slug': typeof LearnSlugRoute
   '/legal/$slug': typeof LegalSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/admin': typeof AdminIndexRoute
@@ -237,6 +253,7 @@ export interface FileRoutesById {
   '/deals': typeof DealsRoute
   '/explore': typeof ExploreRoute
   '/latest': typeof LatestRouteWithChildren
+  '/learn': typeof LearnRouteWithChildren
   '/legal': typeof LegalRouteWithChildren
   '/library': typeof LibraryRoute
   '/news': typeof NewsRoute
@@ -248,6 +265,7 @@ export interface FileRoutesById {
   '/admin/taxonomy': typeof AdminTaxonomyRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/latest/$slug': typeof LatestSlugRoute
+  '/learn/$slug': typeof LearnSlugRoute
   '/legal/$slug': typeof LegalSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/admin/': typeof AdminIndexRoute
@@ -268,6 +286,7 @@ export interface FileRouteTypes {
     | '/deals'
     | '/explore'
     | '/latest'
+    | '/learn'
     | '/legal'
     | '/library'
     | '/news'
@@ -279,6 +298,7 @@ export interface FileRouteTypes {
     | '/admin/taxonomy'
     | '/categories/$slug'
     | '/latest/$slug'
+    | '/learn/$slug'
     | '/legal/$slug'
     | '/tools/$slug'
     | '/admin/'
@@ -296,6 +316,7 @@ export interface FileRouteTypes {
     | '/deals'
     | '/explore'
     | '/latest'
+    | '/learn'
     | '/library'
     | '/news'
     | '/admin/changes'
@@ -306,6 +327,7 @@ export interface FileRouteTypes {
     | '/admin/taxonomy'
     | '/categories/$slug'
     | '/latest/$slug'
+    | '/learn/$slug'
     | '/legal/$slug'
     | '/tools/$slug'
     | '/admin'
@@ -324,6 +346,7 @@ export interface FileRouteTypes {
     | '/deals'
     | '/explore'
     | '/latest'
+    | '/learn'
     | '/legal'
     | '/library'
     | '/news'
@@ -335,6 +358,7 @@ export interface FileRouteTypes {
     | '/admin/taxonomy'
     | '/categories/$slug'
     | '/latest/$slug'
+    | '/learn/$slug'
     | '/legal/$slug'
     | '/tools/$slug'
     | '/admin/'
@@ -354,6 +378,7 @@ export interface RootRouteChildren {
   DealsRoute: typeof DealsRoute
   ExploreRoute: typeof ExploreRoute
   LatestRoute: typeof LatestRouteWithChildren
+  LearnRoute: typeof LearnRouteWithChildren
   LegalRoute: typeof LegalRouteWithChildren
   LibraryRoute: typeof LibraryRoute
   NewsRoute: typeof NewsRoute
@@ -403,6 +428,13 @@ declare module '@tanstack/react-router' {
       path: '/latest'
       fullPath: '/latest'
       preLoaderRoute: typeof LatestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/learn': {
+      id: '/learn'
+      path: '/learn'
+      fullPath: '/learn'
+      preLoaderRoute: typeof LearnRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/legal': {
@@ -488,6 +520,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/latest/$slug'
       preLoaderRoute: typeof LatestSlugRouteImport
       parentRoute: typeof LatestRoute
+    }
+    '/learn/$slug': {
+      id: '/learn/$slug'
+      path: '/$slug'
+      fullPath: '/learn/$slug'
+      preLoaderRoute: typeof LearnSlugRouteImport
+      parentRoute: typeof LearnRoute
     }
     '/legal/': {
       id: '/legal/'
@@ -602,6 +641,16 @@ const LatestRouteChildren: LatestRouteChildren = {
 const LatestRouteWithChildren =
   LatestRoute._addFileChildren(LatestRouteChildren)
 
+interface LearnRouteChildren {
+  LearnSlugRoute: typeof LearnSlugRoute
+}
+
+const LearnRouteChildren: LearnRouteChildren = {
+  LearnSlugRoute: LearnSlugRoute,
+}
+
+const LearnRouteWithChildren = LearnRoute._addFileChildren(LearnRouteChildren)
+
 interface LegalRouteChildren {
   LegalSlugRoute: typeof LegalSlugRoute
   LegalIndexRoute: typeof LegalIndexRoute
@@ -621,6 +670,7 @@ const rootRouteChildren: RootRouteChildren = {
   DealsRoute: DealsRoute,
   ExploreRoute: ExploreRoute,
   LatestRoute: LatestRouteWithChildren,
+  LearnRoute: LearnRouteWithChildren,
   LegalRoute: LegalRouteWithChildren,
   LibraryRoute: LibraryRoute,
   NewsRoute: NewsRoute,

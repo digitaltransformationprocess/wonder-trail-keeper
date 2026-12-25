@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Choosing an AI tool from a real job</title>
+  <desc id="desc">A job brief on the left, two candidate tools in the middle, and a scored comparison on the right.</desc>
+  <rect width="960" height="540" rx="36" fill="#16181f"/>
+  <circle cx="820" cy="90" r="120" fill="#2a3144" opacity="0.55"/>
+  <circle cx="120" cy="470" r="90" fill="#243044" opacity="0.45"/>
+  <rect x="56" y="78" width="250" height="384" rx="24" fill="#222733"/>
+  <rect x="80" y="108" width="120" height="14" rx="7" fill="#8ea0c4"/>
+  <rect x="80" y="142" width="202" height="10" rx="5" fill="#4d5870"/>
+  <rect x="80" y="164" width="176" height="10" rx="5" fill="#4d5870"/>
+  <rect x="80" y="186" width="188" height="10" rx="5" fill="#4d5870"/>
+  <rect x="80" y="228" width="92" height="28" rx="14" fill="#3d4d6d"/>
+  <rect x="80" y="276" width="202" height="10" rx="5" fill="#4d5870"/>
+  <rect x="80" y="298" width="160" height="10" rx="5" fill="#4d5870"/>
+  <rect x="80" y="340" width="202" height="86" rx="16" fill="#1b2130"/>
+  <rect x="98" y="362" width="166" height="10" rx="5" fill="#7f93bb"/>
+  <rect x="98" y="386" width="128" height="10" rx="5" fill="#5d6d8d"/>
+  <rect x="348" y="108" width="250" height="150" rx="22" fill="#2a3346"/>
+  <rect x="372" y="132" width="88" height="12" rx="6" fill="#c5d0e6"/>
+  <rect x="372" y="160" width="198" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="372" y="182" width="164" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="372" y="214" width="78" height="22" rx="11" fill="#8ea0c4"/>
+  <rect x="348" y="282" width="250" height="150" rx="22" fill="#243044"/>
+  <rect x="372" y="306" width="96" height="12" rx="6" fill="#c5d0e6"/>
+  <rect x="372" y="334" width="198" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="372" y="356" width="150" height="10" rx="5" fill="#6d7c9a"/>
+  <rect x="372" y="388" width="78" height="22" rx="11" fill="#6f84ad"/>
+  <path d="M618 270h54" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M656 256l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="694" y="128" width="210" height="284" rx="24" fill="#222733"/>
+  <rect x="718" y="156" width="110" height="12" rx="6" fill="#8ea0c4"/>
+  <rect x="718" y="196" width="162" height="18" rx="9" fill="#3d4d6d"/>
+  <rect x="718" y="196" width="118" height="18" rx="9" fill="#8ea0c4"/>
+  <rect x="718" y="236" width="162" height="18" rx="9" fill="#3d4d6d"/>
+  <rect x="718" y="236" width="86" height="18" rx="9" fill="#6f84ad"/>
+  <rect x="718" y="276" width="162" height="18" rx="9" fill="#3d4d6d"/>
+  <rect x="718" y="276" width="142" height="18" rx="9" fill="#9bb0d4"/>
+  <rect x="718" y="332" width="162" height="48" rx="14" fill="#1b2130"/>
+  <rect x="736" y="350" width="126" height="12" rx="6" fill="#c5d0e6"/>
+</svg>

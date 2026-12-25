@@ -24,8 +24,8 @@ import {
   DEAL_CATEGORY_LABELS,
   DEAL_OFFER_TYPE_LABELS,
   DEAL_PRICING_LABELS,
-  DEALS,
   DEALS_FAQS,
+  activeDeals,
   dealsUpdatedLabel,
   featuredDeal,
   filterDeals,
@@ -124,8 +124,9 @@ export const Route = createFileRoute("/deals")({
   head: ({ match }) => {
     const s = match.search;
     const filtered = Boolean(s.q || s.pricing || s.category || s.sort);
-    const max = maxDealDiscount(DEALS);
-    const updated = DEALS.map((d) => d.updatedAt).sort().at(-1) ?? "2026-11-16";
+    const liveDeals = activeDeals();
+    const max = maxDealDiscount(liveDeals);
+    const updated = liveDeals.map((d) => d.updatedAt).sort().at(-1) ?? "2026-12-21";
     const title =
       max > 0
         ? `AI Deals ${new Date().getFullYear()} - up to ${max}% off promo codes | ${SITE_NAME}`
@@ -152,8 +153,8 @@ export const Route = createFileRoute("/deals")({
                   { name: "Home", path: "/" },
                   { name: "Deals", path: "/deals" },
                 ]),
-                dealsWebPageJsonLd(updated, DEALS.length, max),
-                dealsItemListJsonLd(DEALS),
+                dealsWebPageJsonLd(updated, liveDeals.length, max),
+                dealsItemListJsonLd(liveDeals),
                 dealsFaqJsonLd(),
               ],
             },
@@ -197,16 +198,17 @@ function DealsPage() {
     el?.scrollIntoView({ inline: "center", block: "nearest", behavior: reduce ? "auto" : "smooth" });
   }, [activeCategory, reduce]);
 
-  const deals = filterDeals(DEALS, {
+  const liveDeals = activeDeals();
+  const deals = filterDeals(liveDeals, {
     ...(search.q ? { q: search.q } : {}),
     pricing: (search.pricing ?? "all") as DealPricing | "all",
     category: (search.category ?? "all") as DealCategory | "all",
     sort: search.sort ?? "discount",
   });
 
-  const updated = dealsUpdatedLabel(DEALS);
-  const spotlight = featuredDeal(DEALS);
-  const maxDiscount = maxDealDiscount(DEALS);
+  const updated = dealsUpdatedLabel(liveDeals);
+  const spotlight = featuredDeal(liveDeals);
+  const maxDiscount = maxDealDiscount(liveDeals);
   const showSpotlight =
     spotlight &&
     !search.q &&
@@ -503,6 +505,11 @@ function FeaturedDeal({ deal, reduce }: { deal: Deal; reduce: boolean }) {
               <p className="mt-1 text-[0.875rem] leading-6 text-muted-foreground text-pretty">
                 {deal.summary}
               </p>
+              {deal.expiresAt ? (
+                <p className="mt-2 text-[0.75rem] font-medium text-deal-ink">
+                  Ends <time dateTime={deal.expiresAt}>{formatDealDate(deal.expiresAt)}</time>
+                </p>
+              ) : null}
             </div>
           </div>
         </div>
@@ -635,6 +642,11 @@ function DealCard({ deal }: { deal: Deal }) {
         <p className="text-[0.875rem] leading-6 text-muted-foreground text-pretty">
           {deal.summary}
         </p>
+        {deal.expiresAt ? (
+          <p className="text-[0.75rem] font-medium text-deal-ink">
+            Ends <time dateTime={deal.expiresAt}>{formatDealDate(deal.expiresAt)}</time>
+          </p>
+        ) : null}
 
         {deal.features.length > 0 ? (
           <ul className="flex list-none flex-wrap gap-1.5 p-0">

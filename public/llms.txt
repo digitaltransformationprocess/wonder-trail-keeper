@@ -11,6 +11,7 @@ Sitemap: https://aidiscov.com/sitemap.xml
 - [Home / search](https://aidiscov.com/): Natural-language discovery of AI solutions
 - [Explore](https://aidiscov.com/explore): Full catalog with filters
 - [Latest](https://aidiscov.com/latest): Blog-style updates on launches, releases, and versions
+- [Learning Hub](https://aidiscov.com/learn): Short AI training lessons with goals, practice tasks, and checklists
 - [News](https://aidiscov.com/news): AI news briefings on models, agents, tools, safety, and policy with links to original publishers
 - [Compare](https://aidiscov.com/compare): Side-by-side comparison of up to 5 tools
 - [Legal](https://aidiscov.com/legal): Terms, privacy, cookies, acceptable use, disclaimer
@@ -20,6 +21,7 @@ Sitemap: https://aidiscov.com/sitemap.xml
 - Tool pages: /tools/{slug}
 - Category pages: /categories/{slug}
 - Latest articles: /latest/{slug}
+- Learning Hub lessons: /learn/{slug}
 
 ## Notes for crawlers
 

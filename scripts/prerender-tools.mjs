@@ -24,6 +24,12 @@ import {
   toolMetaDescription,
   toolPageTitle,
 } from "../src/lib/seo-copy.mjs";
+import {
+  learnCrawlerHtml,
+  learnHubCrawlerHtml,
+  learnPageTitle,
+  lessonBySlug,
+} from "../src/lib/learn.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const distIndex = join(ROOT, "dist", "index.html");
@@ -100,6 +106,12 @@ function defaultMeta(path, base) {
         "What AI tools just shipped: models, features, versions, pricing and access changes. Headlines live on News.",
       h1: "Latest AI product updates",
     },
+    "/learn": {
+      title: "Learning Hub - AI training lessons | AI Discov",
+      description:
+        "Short AI training lessons: choose a tool, write better prompts, check answers, understand RAG and agents, and use AI safely at work.",
+      h1: "Learning Hub",
+    },
     "/news": {
       title: "AI News - model launches, agents & tools | AI Discov",
       description:
@@ -158,6 +170,19 @@ function defaultMeta(path, base) {
     return {
       title: latestPageTitle(name),
       description: "Product update from the AI Discov Latest feed.",
+      h1: name,
+      url,
+      ogType: "article",
+    };
+  }
+
+  if (path.startsWith("/learn/")) {
+    const slug = path.slice("/learn/".length);
+    const lesson = lessonBySlug(slug);
+    const name = lesson?.title || titleCaseSlug(slug);
+    return {
+      title: learnPageTitle(name),
+      description: lesson?.summary || "AI training lesson on the AI Discov Learning Hub.",
       h1: name,
       url,
       ogType: "article",
@@ -364,20 +389,40 @@ function staticCrawlerHtml(path, meta) {
         <h2>Featured AI deal</h2>
         <article>
           <h3>Higgsfield AI</h3>
-          <p>AI video studio for clips, ads, animations, and camera effects from text or image - with consistent characters. Freemium. Up to 50% off via partner offer.</p>
+          <p>Upgrade offer through 22 December 2026: up to 70% off plus unlimited Anime Studio for up to 14 days. Confirm the live countdown and checkout price.</p>
           <p><a href="https://higgsfield.ai?fpr=aidiscov-e700b5" rel="sponsored noopener noreferrer">Get Higgsfield deal</a></p>
         </article>
         <h2>All AI deals</h2>
         <ul>
           <li>
             <h3>Higgsfield AI</h3>
-            <p>AI video · Freemium · up to −50%. Discount of up to 50% applies for a limited window after you open the offer link.</p>
+            <p>AI video · Freemium · up to −70%. Upgrade offer listed through 22 December 2026.</p>
             <p><a href="https://higgsfield.ai?fpr=aidiscov-e700b5" rel="sponsored noopener noreferrer">Get deal</a></p>
           </li>
           <li>
             <h3>ElevenLabs</h3>
-            <p>AI voice · Freemium. Realistic speech, voice cloning, dubbing, and audio production in 70+ languages.</p>
+            <p>AI voice · Freemium. First-month promo through 29 December 2026: Starter $1 then $6/mo, Creator $11 then $22/mo.</p>
             <p><a href="https://try.elevenlabs.io/svxp5cd3i356" rel="sponsored noopener noreferrer">Get deal</a></p>
+          </li>
+          <li>
+            <h3>ElevenCreative</h3>
+            <p>AI voice · Freemium. Same ElevenLabs first-month promo on eligible plans, listed through 29 December 2026.</p>
+            <p><a href="https://try.elevenlabs.io/svxp5cd3i356" rel="sponsored noopener noreferrer">Get deal</a></p>
+          </li>
+          <li>
+            <h3>ElevenAgents</h3>
+            <p>AI voice · Freemium. Agents plans list Starter $1 first month then $6/mo, through 29 December 2026.</p>
+            <p><a href="https://try.elevenlabs.io/svxp5cd3i356" rel="sponsored noopener noreferrer">Get deal</a></p>
+          </li>
+          <li>
+            <h3>ElevenAPI</h3>
+            <p>AI voice · Freemium. Self-serve API plans list Starter $1 first month then $6, Creator $11 first month then $22.</p>
+            <p><a href="https://try.elevenlabs.io/svxp5cd3i356" rel="sponsored noopener noreferrer">Get deal</a></p>
+          </li>
+          <li>
+            <h3>Murf AI</h3>
+            <p>AI voice · Freemium. Free Studio start, Creator listed at $19/mo, API trial with $10 credits. Confirm current plans on Murf.</p>
+            <p><a href="https://get.murf.ai/z72xb1oikg7m" rel="sponsored noopener noreferrer">Get deal</a></p>
           </li>
         </ul>
         <h2>AI deals FAQ</h2>
@@ -404,6 +449,7 @@ function staticCrawlerHtml(path, meta) {
         <ul>
           <li><a href="/explore">Explore</a> - full AI solution catalog with filters</li>
           <li><a href="/latest">Latest</a> - AI product updates and releases</li>
+          <li><a href="/learn">Learning Hub</a> - short AI training lessons</li>
           <li><a href="/news">News</a> - industry briefings</li>
           <li><a href="/deals">Deals</a> - promo codes and partner discounts</li>
           <li><a href="/compare">Compare</a> - side-by-side tool comparison</li>
@@ -427,6 +473,10 @@ function staticCrawlerHtml(path, meta) {
         <p>Also see <a href="/deals">AI Deals</a>, <a href="/latest">Latest updates</a>, and <a href="/compare">Compare</a>.</p>
       </main>
     </div>`;
+  }
+
+  if (path === "/learn") {
+    return learnHubCrawlerHtml();
   }
 
   if (path === "/latest" || path === "/news" || path === "/compare" || path === "/legal") {
@@ -463,6 +513,11 @@ function crawlerRootHtml(path, meta, catalog) {
   if (path.startsWith("/latest/")) {
     const item = catalog.latest.get(path.slice("/latest/".length));
     if (item) return latestCrawlerHtml(item);
+  }
+
+  if (path.startsWith("/learn/")) {
+    const lesson = lessonBySlug(path.slice("/learn/".length));
+    if (lesson) return learnCrawlerHtml(lesson);
   }
 
   if (path.startsWith("/categories/")) {
@@ -534,6 +589,29 @@ function applySeo(html, meta, image, path, catalog) {
     }
   }
 
+  if (path.startsWith("/learn/")) {
+    const lesson = lessonBySlug(path.slice("/learn/".length));
+    if (lesson) {
+      const graph = {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        name: lesson.title,
+        headline: lesson.title,
+        description: clipMetaDescription(lesson.summary, 155),
+        learningResourceType: "Lesson",
+        educationalLevel: lesson.level,
+        timeRequired: `PT${lesson.minutes}M`,
+        dateModified: lesson.updatedAt,
+        mainEntityOfPage: meta.url,
+        url: meta.url,
+      };
+      out = out.replace(
+        /<\/head>/i,
+        `    <script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>\n  </head>`,
+      );
+    }
+  }
+
   // Replace the whole #root block. Nested markup is allowed in the crawler HTML.
   out = out.replace(
     /<div id="root">[\s\S]*<\/div>(?=\s*<\/body>)/i,
@@ -595,6 +673,18 @@ async function main() {
           title: latestPageTitle(item.title),
           description: clipMetaDescription(item.summary || item.title, 155),
           h1: item.title,
+          url: meta.url,
+          ogType: "article",
+        };
+      }
+    }
+    if (path.startsWith("/learn/")) {
+      const lesson = lessonBySlug(path.slice("/learn/".length));
+      if (lesson?.title) {
+        meta = {
+          title: learnPageTitle(lesson.title),
+          description: clipMetaDescription(lesson.summary, 155),
+          h1: lesson.title,
           url: meta.url,
           ogType: "article",
         };
