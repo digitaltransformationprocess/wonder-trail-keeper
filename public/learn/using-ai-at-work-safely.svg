@@ -1,32 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
-  <title id="title">Classifying work data before using an AI tool</title>
-  <desc id="desc">Four data buckets lead to an approved tool, a minimized prompt, and a human review before sharing.</desc>
+  <title id="title">Using AI at work safely</title>
+  <desc id="desc">Classify data, use an approved tool, minimize details, then review before sharing.</desc>
   <rect width="960" height="540" rx="36" fill="#16181f"/>
-  <circle cx="840" cy="80" r="100" fill="#2a3144" opacity="0.45"/>
-  <rect x="56" y="88" width="190" height="150" rx="22" fill="#243044"/>
-  <rect x="266" y="88" width="190" height="150" rx="22" fill="#2a3346"/>
-  <rect x="56" y="258" width="190" height="150" rx="22" fill="#2a3346"/>
-  <rect x="266" y="258" width="190" height="150" rx="22" fill="#243044"/>
-  <rect x="80" y="116" width="90" height="12" rx="6" fill="#c5d0e6"/>
-  <rect x="80" y="148" width="142" height="10" rx="5" fill="#6d7c9a"/>
-  <rect x="290" y="116" width="90" height="12" rx="6" fill="#c5d0e6"/>
-  <rect x="290" y="148" width="142" height="10" rx="5" fill="#6d7c9a"/>
-  <rect x="80" y="286" width="110" height="12" rx="6" fill="#c5d0e6"/>
-  <rect x="80" y="318" width="142" height="10" rx="5" fill="#6d7c9a"/>
-  <rect x="290" y="286" width="100" height="12" rx="6" fill="#c5d0e6"/>
-  <rect x="290" y="318" width="142" height="10" rx="5" fill="#6d7c9a"/>
-  <path d="M476 248h54" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
-  <path d="M514 234l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="550" y="118" width="160" height="260" rx="24" fill="#222733"/>
-  <rect x="578" y="154" width="104" height="12" rx="6" fill="#8ea0c4"/>
-  <rect x="578" y="190" width="104" height="88" rx="16" fill="#1b2130"/>
-  <rect x="596" y="214" width="68" height="10" rx="5" fill="#7f93bb"/>
-  <rect x="578" y="302" width="78" height="28" rx="14" fill="#8ea0c4"/>
-  <path d="M730 248h40" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
-  <path d="M754 234l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="790" y="148" width="118" height="200" rx="24" fill="#2a3346"/>
-  <circle cx="849" cy="214" r="28" fill="#1b2130"/>
-  <path d="M837 214l8 8 16-18" fill="none" stroke="#c5d0e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="814" y="268" width="70" height="12" rx="6" fill="#c5d0e6"/>
-  <rect x="814" y="294" width="70" height="10" rx="5" fill="#6d7c9a"/>
+  <text x="48" y="58" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="18" letter-spacing="2">WORKPLACE SAFETY</text>
+  <rect x="48" y="96" width="200" height="150" rx="20" fill="#243044"/>
+  <text x="72" y="156" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Public</text>
+  <text x="72" y="196" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">Already shareable</text>
+  <rect x="268" y="96" width="200" height="150" rx="20" fill="#2a3346"/>
+  <text x="292" y="156" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Internal</text>
+  <text x="292" y="196" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">Ordinary work notes</text>
+  <rect x="48" y="266" width="200" height="150" rx="20" fill="#2a3346"/>
+  <text x="72" y="326" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Confidential</text>
+  <text x="72" y="366" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">Customers, contracts</text>
+  <rect x="268" y="266" width="200" height="150" rx="20" fill="#243044"/>
+  <text x="292" y="326" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Regulated</text>
+  <text x="292" y="366" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">Follow local policy</text>
+  <path d="M488 256h40" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M514 242l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="548" y="126" width="170" height="260" rx="22" fill="#222733"/>
+  <text x="572" y="178" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Approved</text>
+  <text x="572" y="212" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">tool</text>
+  <text x="572" y="262" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">Minimize</text>
+  <text x="572" y="290" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">names and</text>
+  <text x="572" y="318" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="16">secrets</text>
+  <path d="M730 256h28" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M748 242l18 14-18 14" fill="none" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="774" y="156" width="146" height="200" rx="22" fill="#2a3346"/>
+  <circle cx="847" cy="214" r="26" fill="#1b2130"/>
+  <path d="M836 214l8 8 16-18" fill="none" stroke="#d7e2f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="798" y="276" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600">Review</text>
+  <text x="798" y="306" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="15">Then share</text>
 </svg>

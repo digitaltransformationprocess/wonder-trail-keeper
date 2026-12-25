@@ -62,6 +62,27 @@ function SchemaSteps({ schema }: { schema: LearnSchema }) {
   );
 }
 
+export function LearnSchemaPreview({ lesson }: { lesson: LearnLesson }) {
+  return (
+    <div className="mt-4">
+      <p className="text-[0.7rem] font-medium uppercase tracking-[0.1em] text-muted-foreground">
+        {lesson.schema.title}
+      </p>
+      <ol className="mt-2 flex flex-wrap gap-2" aria-label={`${lesson.schema.title} steps`}>
+        {lesson.schema.steps.map((step, index) => (
+          <li
+            key={step.title}
+            className="inline-flex items-center gap-2 rounded-full bg-fill px-3 py-1.5 text-[0.75rem] text-foreground"
+          >
+            <span className="font-medium text-muted-foreground">{index + 1}</span>
+            {step.title}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 export function LearnLessonVisuals({ lesson }: { lesson: LearnLesson }) {
   return (
     <div className="space-y-5">
@@ -71,7 +92,7 @@ export function LearnLessonVisuals({ lesson }: { lesson: LearnLesson }) {
           alt={lesson.image.alt}
           width={960}
           height={540}
-          className="h-auto w-full"
+          className="h-auto w-full object-contain"
         />
         <figcaption className="px-5 py-3 text-[0.8125rem] leading-6 text-muted-foreground">
           {lesson.image.caption}

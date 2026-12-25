@@ -2,6 +2,7 @@ import { createFileRoute, Link, Outlet, useNavigate, useRouterState } from "@tan
 import { ArrowRight, Clock3 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { z } from "zod";
+import { LearnSchemaPreview } from "@/components/LearnSchema";
 import { SiteShell } from "@/components/SiteShell";
 import {
   LEARN_TRACKS,
@@ -112,36 +113,37 @@ function LearnHub() {
               <Link
                 to="/learn/$slug"
                 params={{ slug: lesson.slug }}
-                className="glass group block overflow-hidden rounded-3xl transition-apple hover:bg-fill/40"
+                className="glass group grid overflow-hidden rounded-3xl transition-apple hover:bg-fill/40"
               >
                 <img
                   src={lesson.image.src}
-                  alt=""
+                  alt={lesson.image.alt}
                   width={960}
                   height={540}
-                  className="h-36 w-full object-cover md:h-44"
+                  className="aspect-[16/9] w-full bg-[#16181f] object-contain"
                 />
                 <div className="px-5 py-5 md:px-6">
-                <div className="flex flex-wrap items-center gap-2 text-[0.75rem] text-muted-foreground">
-                  <span className="rounded-full bg-fill px-2.5 py-0.5 font-medium text-foreground/80">
-                    {learnTrackLabel(lesson.track)}
-                  </span>
-                  <span>{learnLevelLabel(lesson.level)}</span>
-                  <span className="inline-flex items-center gap-1">
-                    <Clock3 className="h-3.5 w-3.5" aria-hidden />
-                    {lesson.minutes} min
-                  </span>
-                </div>
-                <h2 className="type-title mt-3 text-[1.2rem] tracking-[-0.02em] text-balance transition-apple group-hover:text-primary md:text-[1.4rem]">
-                  {lesson.title}
-                </h2>
-                <p className="mt-2 max-w-[62ch] text-[0.9375rem] leading-7 text-pretty text-muted-foreground">
-                  {lesson.summary}
-                </p>
-                <p className="mt-4 inline-flex items-center gap-1.5 text-[0.8125rem] font-medium text-primary">
-                  Start lesson
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-                </p>
+                  <div className="flex flex-wrap items-center gap-2 text-[0.75rem] text-muted-foreground">
+                    <span className="rounded-full bg-fill px-2.5 py-0.5 font-medium text-foreground/80">
+                      {learnTrackLabel(lesson.track)}
+                    </span>
+                    <span>{learnLevelLabel(lesson.level)}</span>
+                    <span className="inline-flex items-center gap-1">
+                      <Clock3 className="h-3.5 w-3.5" aria-hidden />
+                      {lesson.minutes} min
+                    </span>
+                  </div>
+                  <h2 className="type-title mt-3 text-[1.2rem] tracking-[-0.02em] text-balance transition-apple group-hover:text-primary md:text-[1.4rem]">
+                    {lesson.title}
+                  </h2>
+                  <p className="mt-2 max-w-[62ch] text-[0.9375rem] leading-7 text-pretty text-muted-foreground">
+                    {lesson.summary}
+                  </p>
+                  <LearnSchemaPreview lesson={lesson} />
+                  <p className="mt-4 inline-flex items-center gap-1.5 text-[0.8125rem] font-medium text-primary">
+                    Start lesson
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                  </p>
                 </div>
               </Link>
             </motion.li>

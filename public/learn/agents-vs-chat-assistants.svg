@@ -1,28 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
-  <title id="title">Chat, automation, and agent compared</title>
-  <desc id="desc">Three columns show a chat reply, a fixed automation sequence, and an agent that uses tools before a human approval.</desc>
+  <title id="title">Chat, automation, and agent</title>
+  <desc id="desc">Chat writes a reply, automation repeats fixed steps, and an agent uses tools before approval.</desc>
   <rect width="960" height="540" rx="36" fill="#16181f"/>
-  <rect x="48" y="78" width="270" height="384" rx="26" fill="#222733"/>
-  <rect x="80" y="112" width="88" height="12" rx="6" fill="#8ea0c4"/>
-  <rect x="80" y="156" width="206" height="78" rx="18" fill="#2a3346"/>
-  <rect x="100" y="180" width="140" height="10" rx="5" fill="#c5d0e6"/>
-  <rect x="100" y="202" width="108" height="10" rx="5" fill="#6d7c9a"/>
-  <rect x="80" y="256" width="206" height="78" rx="18" fill="#1b2130"/>
-  <rect x="100" y="280" width="150" height="10" rx="5" fill="#9bb0d4"/>
-  <rect x="100" y="302" width="120" height="10" rx="5" fill="#6d7c9a"/>
-  <rect x="80" y="368" width="120" height="28" rx="14" fill="#3d4d6d"/>
-  <rect x="345" y="78" width="270" height="384" rx="26" fill="#243044"/>
-  <rect x="377" y="112" width="110" height="12" rx="6" fill="#8ea0c4"/>
-  <rect x="377" y="164" width="206" height="48" rx="14" fill="#2a3346"/>
-  <rect x="377" y="232" width="206" height="48" rx="14" fill="#2a3346"/>
-  <rect x="377" y="300" width="206" height="48" rx="14" fill="#2a3346"/>
-  <rect x="377" y="368" width="120" height="28" rx="14" fill="#3d4d6d"/>
-  <path d="M480 212v20M480 280v20" stroke="#8ea0c4" stroke-width="4" stroke-linecap="round"/>
-  <rect x="642" y="78" width="270" height="384" rx="26" fill="#222733"/>
-  <rect x="674" y="112" width="78" height="12" rx="6" fill="#8ea0c4"/>
-  <circle cx="777" cy="196" r="36" fill="#2a3346"/>
-  <rect x="674" y="252" width="96" height="44" rx="12" fill="#1b2130"/>
-  <rect x="784" y="252" width="96" height="44" rx="12" fill="#1b2130"/>
-  <rect x="674" y="316" width="206" height="48" rx="14" fill="#2a3346"/>
-  <rect x="674" y="384" width="140" height="28" rx="14" fill="#8ea0c4"/>
+  <text x="48" y="58" fill="#9aabc8" font-family="Inter, Segoe UI, sans-serif" font-size="18" letter-spacing="2">SYSTEM TYPES</text>
+  <rect x="40" y="88" width="280" height="400" rx="24" fill="#222733"/>
+  <text x="68" y="140" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="600">Chat</text>
+  <text x="68" y="188" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">You ask</text>
+  <text x="68" y="224" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">It replies</text>
+  <text x="68" y="280" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">A person still</text>
+  <text x="68" y="312" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">copies or sends</text>
+  <rect x="68" y="360" width="150" height="40" rx="14" fill="#3d4d6d"/>
+  <text x="90" y="386" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="16">Text only</text>
+  <rect x="340" y="88" width="280" height="400" rx="24" fill="#243044"/>
+  <text x="368" y="140" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="600">Automation</text>
+  <text x="368" y="188" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">A trigger starts</text>
+  <text x="368" y="224" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Fixed steps</text>
+  <text x="368" y="280" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Same path</text>
+  <text x="368" y="312" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">every time</text>
+  <rect x="368" y="360" width="168" height="40" rx="14" fill="#3d4d6d"/>
+  <text x="390" y="386" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="16">Known sequence</text>
+  <rect x="640" y="88" width="280" height="400" rx="24" fill="#222733"/>
+  <text x="668" y="140" fill="#d7e2f5" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="600">Agent</text>
+  <text x="668" y="188" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Chooses tools</text>
+  <text x="668" y="224" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Takes steps</text>
+  <text x="668" y="280" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">Can change</text>
+  <text x="668" y="312" fill="#c5d0e6" font-family="Inter, Segoe UI, sans-serif" font-size="18">records or send</text>
+  <rect x="668" y="360" width="176" height="40" rx="14" fill="#8ea0c4"/>
+  <text x="688" y="386" fill="#16181f" font-family="Inter, Segoe UI, sans-serif" font-size="16">Needs approval</text>
 </svg>
