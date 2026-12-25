@@ -16,9 +16,13 @@ describe("Learning Hub", () => {
     expect(nextLesson("how-to-choose-an-ai-tool")?.slug).toBe("prompting-fundamentals");
     expect(nextLesson("using-ai-at-work-safely")?.slug).toBe("use-ai-tips-on-a-real-job");
     expect(nextLesson("use-ai-tips-on-a-real-job")).toBeUndefined();
-    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).toContain(
-      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    );
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.title).toMatch(/Google/);
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).not.toContain("blog.google");
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).not.toContain("NewsFromGoogle");
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).toContain("Tip 1. Resume bullets.");
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).toContain("up to 3,000 cells");
+    expect(lessonBySlug("use-ai-tips-on-a-real-job")?.body).toContain("Tip 70. Recovery contacts.");
+    expect(LEARN_LESSONS).toHaveLength(7);
   });
 
   it("filters lessons by track and writes crawler HTML", () => {
@@ -26,6 +30,7 @@ describe("Learning Hub", () => {
       true,
     );
     expect(learnHubCrawlerHtml()).toContain("<h1>Learning Hub</h1>");
+    expect(learnHubCrawlerHtml()).toContain("Google’s 70 AI tips and prompts of 2026");
     const lesson = lessonBySlug("rag-for-beginners");
     expect(lesson).toBeTruthy();
     expect(learnCrawlerHtml(lesson!)).toContain("<h1>RAG for beginners");

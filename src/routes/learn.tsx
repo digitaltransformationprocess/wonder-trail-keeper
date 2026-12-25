@@ -29,7 +29,7 @@ export const Route = createFileRoute("/learn")({
           {
             name: "description",
             content:
-              "Short AI training lessons: choose a tool, write better prompts, check answers, understand RAG and agents, use AI safely at work, and turn tip lists into a real workflow.",
+              "Short AI training lessons: choose a tool, write better prompts, check answers, understand RAG and agents, use AI safely at work, and study Google’s 70 AI tips and prompts of 2026.",
           },
         ],
       },
@@ -80,6 +80,16 @@ function LearnHub() {
         >
           Short training lessons for real AI work. Each lesson has a goal, a practice task, and a
           checklist — not a news recap.
+        </motion.p>
+        <motion.p variants={fadeUp} className="mt-4">
+          <Link
+            to="/learn/$slug"
+            params={{ slug: "use-ai-tips-on-a-real-job" }}
+            className="inline-flex items-center gap-1.5 text-[0.95rem] font-medium text-primary underline-offset-2 hover:underline"
+          >
+            Open Google’s 70 AI tips and prompts of 2026
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+          </Link>
         </motion.p>
 
         <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-2">

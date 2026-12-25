@@ -216,7 +216,7 @@ Pick a real message you need to write. Draft a four-part prompt, generate an ans
 
 ## Next
 
-Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) before you publish anything important. If you still need a product, go back to [How to choose an AI tool](/learn/how-to-choose-an-ai-tool). To practice with a current public list, try [How to use an AI tip list on a real job](/learn/use-ai-tips-on-a-real-job).`,
+Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) before you publish anything important. If you still need a product, go back to [How to choose an AI tool](/learn/how-to-choose-an-ai-tool). To practice with a current public list, try [Google’s 70 AI tips and prompts of 2026](/learn/use-ai-tips-on-a-real-job).`,
   },
   {
     slug: "how-to-check-an-ai-answer",
@@ -640,16 +640,16 @@ Take one document you used this week. Classify it, list any details that should 
 
 ## Next
 
-Pair this lesson with [How to check an AI answer](/learn/how-to-check-an-ai-answer). If a tool will act on systems, not just draft text, read [Agents vs chat assistants](/learn/agents-vs-chat-assistants). To practice with a current public tip list, continue with [How to use an AI tip list on a real job](/learn/use-ai-tips-on-a-real-job).`,
+Pair this lesson with [How to check an AI answer](/learn/how-to-check-an-ai-answer). If a tool will act on systems, not just draft text, read [Agents vs chat assistants](/learn/agents-vs-chat-assistants). To practice with a current public tip list, continue with [Google’s 70 AI tips and prompts of 2026](/learn/use-ai-tips-on-a-real-job).`,
   },
   {
     slug: "use-ai-tips-on-a-real-job",
-    title: "How to use an AI tip list on a real job",
+    title: "Google’s 70 AI tips and prompts of 2026",
     summary:
-      "A practice lesson on turning Google’s 2026 tips and prompts into one checked workflow, instead of copying a long list into chat.",
+      "A practical guide to 70 Google AI tips for work, learning, shopping, travel, photos, and account safety, with what each feature does and how to check the result.",
     track: "practice",
     level: "beginner",
-    minutes: 15,
+    minutes: 28,
     order: 7,
     updatedAt: "2026-12-25",
     outcomes: [
@@ -675,87 +675,335 @@ Pair this lesson with [How to check an AI answer](/learn/how-to-check-an-ai-answ
         { title: "Save what worked", detail: "Keep the prompt only if the checked result was usable." },
       ],
     },
-    body: `On December 21, 2026, Google published [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/). The same roundup was shared by [News from Google](https://x.com/NewsFromGoogle/status/2135763894199050439). It covers Gemini, Search, Chrome, Maps, Photos, and other Google tools.
+    body: `This guide explains 70 Google AI features you can use for real jobs: a resume, a spreadsheet, a trip, a suspicious text, or a locked account. Each tip says what the feature does, what to give it, and what to check before you trust the result.
 
-A list like that is useful as a menu. It is not a lesson by itself. Copying all 70 tips into a chat will not finish your work, and some features depend on the account, device, language, or region.
+The tools include Gemini, Search, Chrome, Maps, Photos, Gmail, Docs, Sheets, Meet, and related Google apps. A feature can depend on the device, plan, language, or country. If it is missing, keep the job and use a tool you already have.
 
 ## Lesson goal
 
-You will take one published tip, turn it into a prompt for a real job, and check the result before you use it.
+You will pick one job, use the matching tip with your own files and limits, and check the result before you send, buy, or change a setting.
 
-## 1. Treat the list as a menu
+## How to use this guide
 
-Google grouped the roundup around everyday jobs: documents and inbox work, an assistant that can see or hear, study, building apps, shopping, travel, photos, and account safety.
-
-Start from the job, not from the feature name:
-
-- Writing: resume bullets, meeting notes, a follow-up email
-- Research: a dense page, a spreadsheet, a set of sources
-- Planning: a trip budget, a flight price, a saved place
-- Checking: a citation, a suspicious text, an AI watermark
-
-If you do not have that job this week, skip the tip. Trying a feature is not the same as finishing work.
-
-## 2. Adapt the sample prompt
-
-Google’s resume tip includes a sample prompt. The useful parts are the role, the source notes, the number of bullets, and the tone. A copied prompt still needs your material.
-
-A safer version for practice: “Act as a professional resume writer. Use only the notes below. Turn them into four resume bullets for a [role]. Start each bullet with an action verb. Do not invent numbers, employers, or dates. If a result is not in the notes, write not stated. Keep the tone clear and ATS-friendly. Notes: [paste your notes]. Job description: [paste the target role].”
-
-The same pattern works for other tips in the roundup. Google’s gift prompt asks for a person, hobbies, and a dollar cap. Google’s leftover-recipe prompt asks for the ingredients you actually have and a time limit. Google’s Gmail subscription prompt asks for the service, monthly cost, and next renewal date. In each case, the constraint is what makes the answer usable.
+1. Choose one job, not all 70 tips.
+2. Read the tip that matches that job.
+3. Give the tool your real notes, budget, and format. Do not ask it to invent missing facts.
+4. Open the source yourself: a citation, a price, a date, a place, or an account setting.
+5. Confirm any step that sends a message, places an order, or changes access.
 
 Do not paste a resume, inbox, tax file, or customer record into a personal tool unless your workplace allows it. See [Using AI at work safely](/learn/using-ai-at-work-safely).
 
-## 3. Match the tip to the tool you can actually open
+## Work and documents
 
-The roundup mixes chat prompts with product features. Examples from the official list:
+### Tip 1. Resume bullets.
 
-- Gemini in Chrome can summarize a page beside the site you are reading.
-- Google Sheets can fill cells with Gemini and attach web citations, which Google says you can open to double-check facts.
-- Auto browse in Gemini in Chrome can take multi-step browser tasks, and Google says it asks for confirmation before sensitive steps.
-- The Gemini agent can stage drafts or calendar items, and Google says important actions need a voice or one-tap approval.
-- SynthID Detector can check whether an image, video, or audio clip carries a SynthID watermark from Google or partner tools.
+Put your raw work notes and the target job in the Gemini app. Ask for a short set of bullets that start with action verbs and match the role. A useful request names the role, asks for a fixed number of bullets, and says to use only the notes you provided. Check every number, employer, and date against your own notes. A polished bullet that adds a result you did not achieve is not usable.
 
-Availability is not universal. The same article ties some tips to Pixel devices, paid plans, or specific apps. Open the current product page before you plan work around a feature. If the feature is missing, use the underlying job with a tool you already have: summarize the page, list the fees, or compare the two options.
+### Tip 2. Workspace voice.
 
-[Gemini](/tools/gemini) is in the catalog if you want the product page. This lesson does not assume you should switch tools.
+In Gmail, Google Docs, or Google Keep, you can speak instead of typing. Use it to dictate a rough draft, pull a detail from the inbox, or save a quick idea while you are moving. Read the draft before you send it. Voice capture can drop a name or turn a number into the wrong word.
 
-## 4. Check the result, including citations
+### Tip 3. Meet translation.
 
-A citation, a price, a renewal date, or a flight fare is a claim. Open the source.
+Google Meet can translate spoken audio and captions during one-on-one and team calls, across combinations of 63 languages. Each person can turn on translated speech and captions in the language they prefer, without changing the call for everyone else. If a decision depends on the wording, confirm it in the meeting chat or in a written follow-up.
 
-For the Sheets tip, click the cell citation and confirm the page actually supports the number. For a trip plan, check dates and prices on the airline or hotel page. For a subscription list, open the receipt.
+### Tip 4. Sheets with citations.
 
-A SynthID hit is evidence that a watermark was found. No hit does not prove the file is untouched, because not every generator uses SynthID. Use [How to check an AI answer](/learn/how-to-check-an-ai-answer) for the rest of the verification routine.
+Fill with Gemini, or the Sheets AI function, can populate, categorize, or research cells. One request can cover up to 3,000 cells, and cells can include web citations. Open those citations before you use a figure in a report. A filled cell is a draft until the source matches the number.
 
-If the tool can send, buy, delete, or change a setting, stop at the draft. Confirm the action yourself.
+### Tip 5. Markdown in Docs and Drive.
 
-## 5. Keep only the prompt that survived the check
+Google Docs and Drive can preview, edit, and comment on Markdown files without converting them first. You also keep version history. This is useful when a prompt, a README, or a technical note needs to stay in Markdown. After an edit, check that headings, lists, and links still render as you intended.
 
-When the checked result is usable, save three lines:
+### Tip 6. Chrome Skills.
 
-- the job
-- the prompt
-- what you had to correct
+On Chrome desktop, a Skill saves a prompt you already like, either from Gemini in Chrome history or from the built-in Skills library. Rerun it on a page by typing slash or clicking plus. A Skill is handy for the same comparison on many product pages. Still open the page and check the spec, price, or quantity yourself.
 
-That saved prompt is the learning outcome. The other 69 tips can wait until you have those jobs.
+### Tip 7. Gmail search.
+
+In the Gmail search bar, ask a plain-language question instead of guessing keywords. Gemini can return an overview drawn from matching mail. You can also summarize a long thread. Thread summaries are described for personal Gmail accounts. Open the original messages before you act on a date, amount, or commitment.
+
+### Tip 8. Meet notes.
+
+Take notes for me in Google Meet now defaults to a short Quick notes page: decisions and next steps. Full transcripts are still saved in the document tabs. After the call, the post-call screen can draft a follow-up and sync action items to Google Tasks through Workspace Studio. Edit the follow-up before it goes out. Notes can miss who owns a task.
+
+### Tip 9. Google Vids.
+
+Google Vids, using Gemini Omni 1.2 Flash, can generate and edit longer AI video clips, with 1080p upscaling. Through January 31, 2027, a Google Account can generate more clips: the monthly allowance rises from 4 to 25. Check names, logos, and claims in the video before you share it. A generated clip is not proof of a real event.
+
+## Gemini as an assistant
+
+### Tip 10. Gemini notebooks.
+
+In the Gemini app side panel, create a notebook for one class, job search, or trip. Move related chats into it, add PDFs and notes, and set custom instructions so later answers stay with that project. Keep one notebook per job. Mixing two projects is how details leak from one answer into the other.
+
+### Tip 11. Import history.
+
+If you are moving to Gemini, open Gemini import settings. Copy the preference prompt into your previous assistant, then upload the exported ZIP so Gemini can pick up chat history and preferences. Review what you export. Old chats can contain personal or work details you do not want in a new tool.
+
+### Tip 12. Gemini Live camera.
+
+In the Gemini app, start Live and use the camera or screen share. Point the phone at a manual, an error code, or a confusing app, and ask for steps. Gemini can also turn what you show it into a list, a Doc, or a Sheet, keep working after you hang up, and notify you when the document is ready. Follow the real manual or screen if a step controls money, health, or a device setting.
+
+### Tip 13. Daily rundown.
+
+In Gemini Live, ask which emails and calendar events matter today. You can also search, summarize, star, archive, or delete mail by voice. Confirm a deletion or an archive in the inbox. A spoken summary can skip the one message that changes your day.
+
+### Tip 14. Pixel widgets.
+
+On a Pixel, touch and hold the home screen, open Widgets, then Create, and describe the widget you want. Examples include a spending tracker, a trip countdown, or a goal tracker with reminders. Check the numbers the widget shows against the source app. A home-screen card is easy to trust and easy to leave outdated.
+
+### Tip 15. Chrome auto browse.
+
+Gemini in Chrome can take on a multi-step browser task, such as booking parking, updating a recurring order, or organizing trip logistics. It asks for confirmation before sensitive steps. Read that confirmation. Do not approve a payment, a cancellation, or a form submit from a summary alone.
+
+### Tip 16. Gemini agent.
+
+In the Gemini app, the Agent tab keeps quick questions, plans, and background errands in one thread. It can pull deadlines onto Calendar, stage draft replies in Gmail, or prepare a rundown from mail and calendar. Watch progress in Activity, and approve important actions by voice or tap. A staged draft is not sent until you confirm it.
+
+### Tip 17. Rambler.
+
+Rambler is part of Gemini Intelligence on Pixel 10, Pixel 11, and motorola signature 27. While you voice-type a text or email, it removes filler words and formats the message. Read the cleaned text before sending. Removing “um” is useful. Changing the meaning is not.
+
+### Tip 18. Search Live.
+
+In the Google app on Android or iOS, tap Live under the search bar and talk. Turn on the camera to show what you are looking at. Steps, nearby stores, and web links can appear on screen while you speak. Open the link if the answer affects a purchase, a repair, or a deadline.
+
+### Tip 19. Search alerts.
+
+In AI Mode, say what to watch: tickets when they go on sale, weekend activities, or a price drop. Search can keep checking sites, forums, and retailers, then send an alert in the Google app with links. Treat the alert as a lead. Open the page and confirm the price, date, and seller.
+
+## Learning
+
+### Tip 20. Gemini Canvas.
+
+Canvas is a workspace beside the Gemini chat. It can turn class PDFs into a quiz, turn a spreadsheet into a calculator or tracker, or tighten highlighted copy. Open a chat, select Canvas, and name the output you want, such as a multiple-choice quiz from lecture notes. Check the quiz answers against the source notes before you study from them.
+
+### Tip 21. Gemini Notebook audio.
+
+Gemini Notebook can already take photos and uploads of notes or worksheets. The mobile audio recorder can also capture a lecture. Those notes stay next to the sources, so you can chat, cite, and edit them later. After class, check names and formulas in the notes against the recording or the handout.
+
+### Tip 22. Notebook slides and video.
+
+Ask Gemini Notebook to turn uploaded sources into slides or a narrated video overview. Edit the outline and visual style before it renders. A slide deck is only as accurate as the files you uploaded. Remove a slide if the source does not support the claim.
+
+### Tip 23. Interactive models.
+
+Ask Gemini to visualize a hard idea inside the chat, such as a rotating molecule, lunar phases, or a physics simulation you can turn. Use the model to understand the idea, then check the explanation in the course material. A smooth animation can still simplify the science too far.
+
+### Tip 24. Search quizzes.
+
+Search can build a practice quiz with an explanation for each answer, including prep for tests such as the SAT. Ask for the subject, the level, and the kind of questions you need. Work the quiz, then check any explanation that disagrees with your textbook or teacher.
+
+### Tip 25. Circle to Search.
+
+On Android, Circle to Search can take several objects in one image and one question about all of them, such as what the animals are and how they live together. Use the answer as a starting ID. For a purchase, a plant, or a safety question, confirm the identification from a second source.
+
+### Tip 26. Translate practice.
+
+In Google Translate, open practice, set your level and goal, and do listening and speaking sessions. On Android, pronunciation practice is available in the United States and India for English, Spanish, and Hindi. Use the feedback before a real conversation, and still listen to a fluent speaker when the phrase matters.
+
+### Tip 27. Antigravity.
+
+Google Antigravity is a coding environment for newer Gemini models, in a desktop app and a command-line interface. On eligible plans, remote agents can run in cloud virtual machines: start a refactor or feature, check progress from a browser, and come back to tests and a pull request. When one session is not enough, /swarm can run parallel agents in separate workspaces. Review the diff and the test output before you merge.
+
+## Apps and code
+
+### Tip 28. Sketch to app.
+
+Draw a simple mockup on paper, such as a habit tracker or a budget tool. Photograph it, upload it in the Gemini app, open Canvas, and ask Gemini to code a preview. You can then change colors or features in Canvas. Click through the preview. A sketch-to-app result is a prototype, not a finished product.
+
+### Tip 29. AI Studio.
+
+Google AI Studio can turn a prompt into a web app or a native Android app. Web apps can use Firebase for a database and sign-in, connect to Google Workspace, or support multiplayer. Android apps can use Kotlin and Jetpack Compose, with an emulator in the browser. Eligible new builders can deploy a web app to Google Cloud at no cost. Read the current deploy terms before you publish, and test sign-in and saved data yourself.
+
+### Tip 30. Project Genie.
+
+Project Genie can build an interactive world from a short description or a photo. You can preview and adjust the world and character with Nano Banana 3, then explore in first person or third person. This is a creative sandbox. Do not treat a generated place as a real location or a real product.
+
+### Tip 31. Coding agents and docs.
+
+Coding agents can write outdated Gemini API code because their training data stops at a cutoff date. The Gemini Docs MCP server connects an agent to current API docs, including SDKs and model information. Gemini Agent Skills add instructions that point the agent at current SDK patterns. In Google’s April 2026 evaluations, using both raised the pass rate and used fewer tokens per correct answer than plain prompting. Still compile the sample and check it against the current docs.
+
+### Tip 32. File slicing.
+
+In Google AI Studio and Google Cloud’s Gemini platform, the Gemini API can take PDFs, Office and OpenDocument files, audio, and video, then inspect only the pages, sheet tabs, cells, media segments, or layers you name. Billing applies to the parts Gemini inspects. Name the exact range. A slice that misses the appendix can miss the number you needed.
+
+### Tip 33. Gemma 4.
+
+Gemma 4 is Google’s open model family, released under the Apache 2.0 license, and it can run offline. E2B and E4B can run on phones and Raspberry Pi. The 12B model is aimed at laptops with 16 GB of memory. Quantized 26B mixture-of-experts and 31B versions can run on consumer GPUs. Models are available from Hugging Face, Kaggle, or Ollama, and you can adapt them with Colab, Google Cloud’s Gemini platform, or a local GPU. Read the license and the hardware notes before you rely on a local model for private files.
+
+## Everyday life and shopping
+
+### Tip 34. Personal Intelligence.
+
+If you opt in, Gemini or AI Mode in Search can use connected Wallet, Drive, or Photos data. That can help with personal finance questions or with gathering Drive files for a task such as tax prep. Connect only the apps you are willing to use for that answer. Disconnect them when the job is done if you do not want ongoing access.
+
+### Tip 35. Gemini in Chrome.
+
+Click Ask Gemini in the Chrome toolbar to open the side panel beside the page. Ask it to summarize a long instruction page, compare products, explain jargon, or list fees and deadlines in a return policy. Then read those fees and dates on the page itself. The side panel can miss a footnote.
+
+### Tip 36. Forgotten subscriptions.
+
+In the Gmail side panel, ask Gemini to find recurring subscription receipts from a recent period. Ask for the service, the cost, and the next renewal date. Open each receipt. A missed renewal date is the detail that matters if you plan to cancel.
+
+### Tip 37. Lens while thrifting.
+
+In the Google app, open Lens and photograph a secondhand item. Ask about the decade, the designer, a typical price, or how to style it. Check the label and a current listing before you buy. Lens can suggest a brand. It cannot authenticate the item.
+
+### Tip 38. Gift ideas.
+
+Tell Gemini who the gift is for, two or three interests, and a firm budget. Ask for a short list, not a generic catalog. Check the current price and whether the item is actually available. A gift idea over budget is not a match.
+
+### Tip 39. Universal Cart.
+
+Save items from different stores into Universal Cart on Google. You can get alerts for price drops and restocks, and see merchant promo codes. Google Wallet can also suggest a card based on perks before you pay with Google Pay or on the store site. Confirm the final price, shipping, and return rule on the store page.
+
+### Tip 40. Price Insights.
+
+Open a product on Google to see whether the current price is low, typical, or high compared with other retailers. You can track the price or ask to be notified when it goes on sale. A “low” label is a comparison, not a guarantee that the seller or the condition is right.
+
+### Tip 41. Gemini for Home.
+
+In the Google Home app, turn on Continued Conversation. Gemini for Home can then take follow-up questions without the wake phrase each time, and it can ignore some background talk. Supported languages depend on the household setup. If a follow-up controls a lock, alarm, or purchase, confirm the device state yourself.
+
+### Tip 42. Room ideas.
+
+In AI Mode, upload a photo of the room and ask for furniture, paint, or layout ideas that fit the space. Include a real measurement, such as wall width, if the item has to fit. Measure again before you order. A generated room can ignore a door, a radiator, or a walkway.
+
+### Tip 43. Outfit preview.
+
+In the Gemini app, upload a photo of yourself and screenshots of clothes you are considering. Ask to see the combination, or to change one piece, such as the top color. Use the preview to narrow choices. Check size, fabric, and color on the product page. A generated image can change the fit.
+
+### Tip 44. Photos wardrobe.
+
+Google Photos can group clothes from past pictures into a wardrobe. Filter by category, mix pieces on a moodboard, and use Try it on for a virtual preview. The catalog only knows clothes that appear in your photos. Check the real garment before you plan an outfit around it.
+
+### Tip 45. Kitchen swaps.
+
+Ask Gemini for a pantry substitute, or for recipes that use leftovers you actually have. Name the ingredients and a time limit. Check allergies, cooking temperatures, and whether a substitute changes the recipe. Do not cook from a suggestion that adds an ingredient you do not have.
+
+### Tip 46. Health Coach.
+
+In the Google Health app, Health Coach can adapt guidance to goals, routine, equipment, and injuries, and it can change the plan when those inputs change. With Google Health Premium, it can add proactive insights for fitness, sleep, nutrition, and cycle tracking, weekly workout plans, and Ask Coach. It is available on Pixel Watch and Fitbit, and some third-party devices can connect. This is not a diagnosis. For pain, medication, or a medical decision, use a clinician.
+
+### Tip 47. YouTube and Music.
+
+Ask YouTube can recommend videos, build a feed around a mood, and make a weekly podcast lineup. Ask Music can suggest new tracks. Use the suggestions to browse. Check the channel, the date, and whether a video is an ad or a real review before you treat it as advice.
+
+## Travel and maps
+
+### Tip 48. Trip Canvas.
+
+In AI Mode, open the plus menu, choose Canvas, and describe the trip: who is going, budget, pace, and constraints such as pet-friendly stops. The side panel can draft flights, hotels, and daily stops, and you can refine it with follow-ups. Check every flight time, hotel rule, and opening hour on the booking or venue page.
+
+### Tip 49. Intelligent Eyewear.
+
+On supported frames, long-press the touchpad and ask to start live translation. Google says translation can play in more than 70 languages. You can also set a destination by voice and hear Maps directions for walking, biking, or driving. If the frames are not available where you are, use the phone for the same job. Confirm a street or platform with your eyes, not only with the audio.
+
+### Tip 50. Flight Deals.
+
+In Google Flights, open Flight Deals from the top-left menu and describe a flexible trip, such as a week this winter, a food city, and nonstop only. It uses Google Flights data across airlines and booking sites, including destinations you did not name. Open the fare and check baggage, stops, and the final price before you book.
+
+### Tip 51. Ask Maps.
+
+Ask Maps answers practical place questions, using Gemini models and information across a large set of places. Ask in plain language, such as whether a public court with lights is open tonight. Before you go, check the hours, weather, and parking on the place page. A conversational answer can be out of date.
+
+### Tip 52. Maps Lists.
+
+If you have saved many places, ask which saved spots have availability for your group and time, such as five people in the next 30 minutes. Ask Maps can look across your lists and check live availability. Call or open the booking page if the table, ticket, or appointment matters.
+
+### Tip 53. Maps navigation.
+
+While navigating by car, on foot, or by bike, ask Gemini for a stop along the way, what is nearby, the neighborhood, or your arrival time. Keep your attention on the road or path. Confirm a restaurant or exit on the map before you change route.
+
+### Tip 54. Trip budgets.
+
+Give Gemini a daily or total spending cap and ask for an itinerary, plus a couple of variations, such as a slower wellness trip and a cheaper backpacking version. Compare the trade-offs, then price the hotels, trains, and tickets yourself. A budget draft often leaves out taxes, bags, or local transport.
+
+### Tip 55. Flight price tracking.
+
+In AI Mode, describe the route and dates, then ask it to watch the fare. You can get an email if the price changes. Open the email link and confirm the same dates, airports, and fare class. A tracked price can move again before you pay.
+
+## Photos and media
+
+### Tip 56. Video Remix.
+
+In Google Photos, open Create and use Video Remix, powered by Gemini Omni. It can relight a clip, replace a plain background, or apply a watercolor, sketch, or oil-paint look. Label a remixed clip if you share it as a record of what happened. The edit can change what the scene shows.
+
+### Tip 57. Video maker.
+
+Also in the Photos Create tab, video maker can build a highlight reel from pictures and clips you choose. You can apply a template and match cuts to the beat of a soundtrack. Watch the reel before sharing. Check that no private photo was included by accident.
+
+### Tip 58. Ask Photos.
+
+Ask Photos can make a quick touch-up or a longer edit from a description, such as removing a reflection. Say exactly what should change and what should stay. Look at the result at full size. An edit can alter a face, a sign, or a document in the background.
+
+### Tip 59. Photos Recap.
+
+Open the 2026 Recap at the top of Google Photos. With Gemini features in Photos turned on, the recap can add stories, themes, and captions. You can hide photos and change the soundtrack before sharing. Review every photo in the recap. A private image should not go out with a shared recap.
+
+### Tip 60. Personal images.
+
+With Personal Intelligence and Google apps connected, Nano Banana in the Gemini app can make an image from your preferences and Photos library, without a manual upload. Ask for a specific scene, and say what must stay accurate. Do not use a generated image as proof of a real moment.
+
+### Tip 61. Nano Banana edits.
+
+Nano Banana 3 can change one part of an image, such as a jacket, a sign, or a product, and leave the rest alone. It can also recolor an object with a hex code, or make a sticker on a transparent background. Compare the edit with the original. If the image will be published, say that it was edited.
+
+## Family, account, and safety
+
+### Tip 62. Ask Family Link.
+
+In the Google Family Link app, Ask Family Link can check a child’s device habits and change settings in the chat, such as locking a phone for dinner, moving downtime, or adding a short amount of screen time. Confirm the child’s name and the new limit after the change. A chat command should match the setting you see in the app.
+
+### Tip 63. SynthID Detector.
+
+Upload an image, video, or audio clip to SynthID Detector to see whether it carries a SynthID watermark from Google or partner tools. A watermark is a useful signal. A missing watermark does not prove the file is untouched, and a watermark does not tell you whether the content is true.
+
+### Tip 64. Ad controls.
+
+On an ad in Search, YouTube, or Discover, open the three-dot menu to see advertiser verification and how the ad was made. That panel may include a disclosure when generative AI was used. My Ad Center is where you set ad preferences and limit sensitive topics. Check the advertiser before you click through to a payment page.
+
+### Tip 65. Security Checkup.
+
+Run Google Security Checkup to see signed-in devices and third-party apps connected to the account. Remove access you no longer use, and set up passkeys so a lookalike site cannot collect the password as easily. Do this from the real account settings, not from a link in an unexpected email.
+
+### Tip 66. Scam ads.
+
+Treat an offer that looks too good as suspect. Check the web address, and use the three-dot menu to report a suspicious ad. Google says it blocks most policy-violating ads before people see them, and it prohibits deceptive and impersonation ads. A blocked-ad rate does not make every remaining ad safe.
+
+### Tip 67. Call Screen.
+
+On Pixel 11, you can screen an unknown caller. Gemini asks why the person is calling and shows a live transcript, so you can join or hang up. Do not share a code, password, or payment detail because a screened call sounded official. Call the organization back on a number you already trust.
+
+### Tip 68. Suspicious texts.
+
+If a text looks wrong, do not open the link first. On Android, long-press the home button or navigation bar, open Circle to Search, and circle the message. You can get an overview and suggested next steps. On Android and iOS, you can also screenshot the message, open Lens in the Google app, and check the screenshot. If it asks for a login or a payment, stop.
+
+### Tip 69. Android parental controls.
+
+On devices that update to Android 17, parental controls live in Settings and are protected by a PIN. You can set daily screen time, schedule downtime, filter Google Play downloads by content rating, and limit or block specific apps. Set the PIN yourself, and check the limits on the child’s device after you save them.
+
+### Tip 70. Recovery contacts.
+
+If you lose the phone or get locked out, a recovery contact can help confirm that the sign-in is really you. You can add up to 10 people. They do not get access to the account or to your personal information. Choose people you can still reach if you lose the phone, and tell them they may be asked to help.
 
 ## Practice
 
-Open the official Google roundup. Pick one tip that matches a job you have this week. Rewrite the prompt with your own constraints. Run it once. Check every number, name, date, or citation against the original source. Keep the prompt only if you would use the result.
+Choose one tip. Write the job, the limit, and the fact you will check. Run it once. Keep the prompt or the setting only if the checked result is usable.
 
 ## Checklist
 
-- You chose one job, not the whole list.
-- The prompt includes your source material and a limit.
-- Missing facts are marked, not invented.
-- Citations, prices, and dates were opened, not trusted from the summary.
-- Sensitive files stayed out of a tool your workplace does not allow.
-- Any send, purchase, or account change still needs your confirmation.
+- You picked one job instead of trying all 70 tips.
+- The prompt uses your material and does not invent missing facts.
+- Prices, dates, citations, and availability were checked on the product or source page.
+- A send, purchase, account change, or device setting still needed your confirmation.
+- A missing feature was skipped instead of forced.
 
 ## Next
 
-Review [Prompting fundamentals](/learn/prompting-fundamentals) if the first draft was vague. If the tool will act in a browser or inbox, read [Chat assistants, agents, and automations](/learn/agents-vs-chat-assistants).`,
+Review [Prompting fundamentals](/learn/prompting-fundamentals) if the first draft was vague. If the tool will act in a browser or inbox, read [Chat assistants, agents, and automations](/learn/agents-vs-chat-assistants). For the verification routine, use [How to check an AI answer](/learn/how-to-check-an-ai-answer).`,
   },
 ];
 

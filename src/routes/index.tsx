@@ -695,7 +695,7 @@ function Discover() {
                 </h2>
                 <p className="mt-2 text-[0.9375rem] leading-7 text-muted-foreground">
                   Short lessons on choosing a tool, prompting, checking answers, RAG, agents,
-                  safer workplace use, and turning AI tips into a real workflow.
+                  safer workplace use, and Google’s 70 AI tips and prompts of 2026.
                 </p>
               </div>
               <Link
